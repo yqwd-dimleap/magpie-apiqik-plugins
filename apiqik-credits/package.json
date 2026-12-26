@@ -1,0 +1,10 @@
+{
+  "name": "apiqik-credits",
+  "version": "0.1.0",
+  "description": "APIQIK（公司网关）控制台积分查询：总积分、已用、剩余，自动续签登录态，并通过本机 127.0.0.1 服务提供给 magpie 的余额卡片。",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": ["index.mjs", "README.md"],
+  "keywords": ["magpie-plugin", "apiqik", "balance", "credits"],
+  "license": "MIT"
+}

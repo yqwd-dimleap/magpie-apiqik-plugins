@@ -1,0 +1,890 @@
+[
+ {
+  "id": "aqa",
+  "name": "aqa",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-3-5-haiku-20241022",
+  "name": "claude-3-5-haiku-20241022",
+  "context": 204800,
+  "released": "2024-10-22"
+ },
+ {
+  "id": "claude-3-5-sonnet-20240620",
+  "name": "claude-3-5-sonnet-20240620",
+  "context": 204800,
+  "released": "2024-06-21"
+ },
+ {
+  "id": "claude-3-5-sonnet-20241022",
+  "name": "claude-3-5-sonnet-20241022",
+  "context": 204800,
+  "released": "2024-10-22"
+ },
+ {
+  "id": "claude-3-7-sonnet-20250219",
+  "name": "claude-3-7-sonnet-20250219",
+  "context": 204800,
+  "released": "2025-02-24"
+ },
+ {
+  "id": "claude-fable-5",
+  "name": "claude-fable-5",
+  "context": 0,
+  "released": "2026-06-07"
+ },
+ {
+  "id": "claude-fable-5-1",
+  "name": "claude-fable-5-1",
+  "context": 1000000,
+  "released": "2026-09-01"
+ },
+ {
+  "id": "claude-fable-5-2",
+  "name": "claude-fable-5-2",
+  "context": 0,
+  "released": "2026-11-09"
+ },
+ {
+  "id": "claude-fable-5-thinking",
+  "name": "claude-fable-5-thinking",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-haiku-4-5",
+  "name": "claude-haiku-4-5",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-haiku-4-5-20251001",
+  "name": "claude-haiku-4-5-20251001",
+  "context": 204800,
+  "released": "2025-10-15"
+ },
+ {
+  "id": "claude-haiku-4-5-20251001-thinking",
+  "name": "claude-haiku-4-5-20251001-thinking",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-haiku-5-5",
+  "name": "claude-haiku-5-5",
+  "context": 1000000,
+  "released": "2026-10-07"
+ },
+ {
+  "id": "claude-opus-4-1-20250805",
+  "name": "claude-opus-4-1-20250805",
+  "context": 204800,
+  "released": ""
+ },
+ {
+  "id": "claude-opus-4-1-20250805-thinking",
+  "name": "claude-opus-4-1-20250805-thinking",
+  "context": 204800,
+  "released": ""
+ },
+ {
+  "id": "claude-opus-4-20250514",
+  "name": "claude-opus-4-20250514",
+  "context": 204800,
+  "released": "2025-05-22"
+ },
+ {
+  "id": "claude-opus-4-5",
+  "name": "claude-opus-4-5",
+  "context": 0,
+  "released": "2025-11-24"
+ },
+ {
+  "id": "claude-opus-4-5-20251101",
+  "name": "claude-opus-4-5-20251101",
+  "context": 204800,
+  "released": "2025-11-24"
+ },
+ {
+  "id": "claude-opus-4-5-20251101-thinking",
+  "name": "claude-opus-4-5-20251101-thinking",
+  "context": 204800,
+  "released": ""
+ },
+ {
+  "id": "claude-opus-4-6",
+  "name": "claude-opus-4-6",
+  "context": 0,
+  "released": "2026-02-04"
+ },
+ {
+  "id": "claude-opus-4-6-high",
+  "name": "claude-opus-4-6-high",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-opus-4-6-low",
+  "name": "claude-opus-4-6-low",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-opus-4-6-medium",
+  "name": "claude-opus-4-6-medium",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-opus-4-6-thinking",
+  "name": "claude-opus-4-6-thinking",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-opus-4-7",
+  "name": "claude-opus-4-7",
+  "context": 0,
+  "released": "2026-04-14"
+ },
+ {
+  "id": "claude-opus-4-7-thinking",
+  "name": "claude-opus-4-7-thinking",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-opus-4-8",
+  "name": "claude-opus-4-8",
+  "context": 0,
+  "released": "2026-05-28"
+ },
+ {
+  "id": "claude-opus-5",
+  "name": "claude-opus-5",
+  "context": 0,
+  "released": "2026-07-24"
+ },
+ {
+  "id": "claude-opus-5-5",
+  "name": "claude-opus-5-5",
+  "context": 0,
+  "released": "2026-09-22"
+ },
+ {
+  "id": "claude-sonnet-4",
+  "name": "claude-sonnet-4",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-sonnet-4-20250514",
+  "name": "claude-sonnet-4-20250514",
+  "context": 0,
+  "released": "2025-05-22"
+ },
+ {
+  "id": "claude-sonnet-4-20250514-thinking",
+  "name": "claude-sonnet-4-20250514-thinking",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-sonnet-4-5",
+  "name": "claude-sonnet-4-5",
+  "context": 0,
+  "released": "2025-09-29"
+ },
+ {
+  "id": "claude-sonnet-4-5-20250929",
+  "name": "claude-sonnet-4-5-20250929",
+  "context": 204800,
+  "released": "2025-09-29"
+ },
+ {
+  "id": "claude-sonnet-4-5-20250929-thinking",
+  "name": "claude-sonnet-4-5-20250929-thinking",
+  "context": 204800,
+  "released": ""
+ },
+ {
+  "id": "claude-sonnet-4-6",
+  "name": "claude-sonnet-4-6",
+  "context": 0,
+  "released": "2026-02-17"
+ },
+ {
+  "id": "claude-sonnet-4-6-thinking",
+  "name": "claude-sonnet-4-6-thinking",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "claude-sonnet-5",
+  "name": "claude-sonnet-5",
+  "context": 0,
+  "released": "2026-06-29"
+ },
+ {
+  "id": "claude-sonnet-5-5",
+  "name": "claude-sonnet-5-5",
+  "context": 0,
+  "released": "2026-09-28"
+ },
+ {
+  "id": "deep-research-pro-preview-12-2025",
+  "name": "deep-research-pro-preview-12-2025",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "deepseek-mock",
+  "name": "deepseek-mock",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "deepseek-v4-flash",
+  "name": "deepseek-v4-flash",
+  "context": 0,
+  "released": "2026-04-24"
+ },
+ {
+  "id": "deepseek-v4-pro",
+  "name": "deepseek-v4-pro",
+  "context": 0,
+  "released": "2026-04-24"
+ },
+ {
+  "id": "deepseek-v4-pro-0813",
+  "name": "deepseek-v4-pro-0813",
+  "context": 0,
+  "released": "2026-08-13"
+ },
+ {
+  "id": "deepseek-v4.1-flash",
+  "name": "deepseek-v4.1-flash",
+  "context": 0,
+  "released": "2026-09-10"
+ },
+ {
+  "id": "deepseek-v4.1-flash-1017",
+  "name": "deepseek-v4.1-flash-1017",
+  "context": 1000000,
+  "released": "2026-10-17"
+ },
+ {
+  "id": "deepseek-v4.1-flash-1214",
+  "name": "deepseek-v4.1-flash-1214",
+  "context": 1000000,
+  "released": "2026-12-14"
+ },
+ {
+  "id": "doubao-seed-1-6-flash-250828",
+  "name": "doubao-seed-1-6-flash-250828",
+  "context": 0,
+  "released": "2025-08-28"
+ },
+ {
+  "id": "doubao-seed-2-0-pro-260215",
+  "name": "doubao-seed-2-0-pro-260215",
+  "context": 0,
+  "released": "2026-02-14"
+ },
+ {
+  "id": "doubao-seed-2-1-pro-260628",
+  "name": "doubao-seed-2-1-pro-260628",
+  "context": 256000,
+  "released": "2026-06-23"
+ },
+ {
+  "id": "doubao-seed-2-1-turbo-260628",
+  "name": "doubao-seed-2-1-turbo-260628",
+  "context": 0,
+  "released": "2026-06-23"
+ },
+ {
+  "id": "doubao-seed-evolving",
+  "name": "doubao-seed-evolving",
+  "context": 0,
+  "released": "2026-06-23"
+ },
+ {
+  "id": "ernie-5.5-flash-preview",
+  "name": "ernie-5.5-flash-preview",
+  "context": 1000000,
+  "released": "2026-11-27"
+ },
+ {
+  "id": "ernie-light-dt-1.0",
+  "name": "ernie-light-dt-1.0",
+  "context": 1000000,
+  "released": "2026-11-27"
+ },
+ {
+  "id": "gemini-2.0-flash",
+  "name": "gemini-2.0-flash",
+  "context": 1048576,
+  "released": ""
+ },
+ {
+  "id": "gemini-2.0-flash-001",
+  "name": "gemini-2.0-flash-001",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-2.0-flash-lite",
+  "name": "gemini-2.0-flash-lite",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-2.0-flash-lite-001",
+  "name": "gemini-2.0-flash-lite-001",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-2.5-computer-use-preview-10-2025",
+  "name": "gemini-2.5-computer-use-preview-10-2025",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-2.5-flash",
+  "name": "gemini-2.5-flash",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-2.5-flash-lite",
+  "name": "gemini-2.5-flash-lite",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-2.5-flash-lite-preview-09-2025",
+  "name": "gemini-2.5-flash-lite-preview-09-2025",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-2.5-pro",
+  "name": "gemini-2.5-pro",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-3-flash-preview",
+  "name": "gemini-3-flash-preview",
+  "context": 0,
+  "released": "2025-12-17"
+ },
+ {
+  "id": "gemini-3-pro-preview",
+  "name": "gemini-3-pro-preview",
+  "context": 0,
+  "released": "2025-11-18"
+ },
+ {
+  "id": "gemini-3.1-flash-lite",
+  "name": "gemini-3.1-flash-lite",
+  "context": 0,
+  "released": "2026-05-07"
+ },
+ {
+  "id": "gemini-3.1-flash-lite-preview",
+  "name": "gemini-3.1-flash-lite-preview",
+  "context": 0,
+  "released": "2026-03-03"
+ },
+ {
+  "id": "gemini-3.1-pro-preview",
+  "name": "gemini-3.1-pro-preview",
+  "context": 0,
+  "released": "2026-02-19"
+ },
+ {
+  "id": "gemini-3.1-pro-preview-customtools",
+  "name": "gemini-3.1-pro-preview-customtools",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-3.5-flash",
+  "name": "gemini-3.5-flash",
+  "context": 0,
+  "released": "2026-05-19"
+ },
+ {
+  "id": "gemini-3.5-flash-lite",
+  "name": "gemini-3.5-flash-lite",
+  "context": 0,
+  "released": "2026-07-21"
+ },
+ {
+  "id": "gemini-3.6-flash",
+  "name": "gemini-3.6-flash",
+  "context": 0,
+  "released": "2026-07-21"
+ },
+ {
+  "id": "gemini-3.8-flash",
+  "name": "gemini-3.8-flash",
+  "context": 1000000,
+  "released": "2026-09-02"
+ },
+ {
+  "id": "gemini-4-argon",
+  "name": "gemini-4-argon",
+  "context": 0,
+  "released": "2026-10-13"
+ },
+ {
+  "id": "gemini-flash-latest",
+  "name": "gemini-flash-latest",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-flash-lite-latest",
+  "name": "gemini-flash-lite-latest",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-omni-flash-preview",
+  "name": "gemini-omni-flash-preview",
+  "context": 0,
+  "released": "2026-06-30"
+ },
+ {
+  "id": "gemini-pro-latest",
+  "name": "gemini-pro-latest",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-robotics-er-1.5-preview",
+  "name": "gemini-robotics-er-1.5-preview",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemini-robotics-er-1.6-preview",
+  "name": "gemini-robotics-er-1.6-preview",
+  "context": 0,
+  "released": "2026-04-14"
+ },
+ {
+  "id": "gemma-3-12b-it",
+  "name": "gemma-3-12b-it",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemma-3-1b-it",
+  "name": "gemma-3-1b-it",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemma-3-27b-it",
+  "name": "gemma-3-27b-it",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemma-3-4b-it",
+  "name": "gemma-3-4b-it",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemma-3n-e2b-it",
+  "name": "gemma-3n-e2b-it",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gemma-3n-e4b-it",
+  "name": "gemma-3n-e4b-it",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "glm-5",
+  "name": "glm-5",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "glm-5.1",
+  "name": "glm-5.1",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "glm-5.2",
+  "name": "glm-5.2",
+  "context": 0,
+  "released": "2026-06-16"
+ },
+ {
+  "id": "glm-5.3",
+  "name": "glm-5.3",
+  "context": 1000000,
+  "released": "2026-08-14"
+ },
+ {
+  "id": "glm-5.3-flash",
+  "name": "glm-5.3-flash",
+  "context": 1000000,
+  "released": "2026-08-26"
+ },
+ {
+  "id": "gpt-4.1",
+  "name": "gpt-4.1",
+  "context": 0,
+  "released": "2025-04-14"
+ },
+ {
+  "id": "gpt-4.1-2025-04-14",
+  "name": "gpt-4.1-2025-04-14",
+  "context": 0,
+  "released": "2025-04-14"
+ },
+ {
+  "id": "gpt-4.1-mini",
+  "name": "gpt-4.1-mini",
+  "context": 1048576,
+  "released": "2025-04-14"
+ },
+ {
+  "id": "gpt-4.1-mini-2025-04-14",
+  "name": "gpt-4.1-mini-2025-04-14",
+  "context": 1048576,
+  "released": "2025-04-14"
+ },
+ {
+  "id": "gpt-4.1-nano",
+  "name": "gpt-4.1-nano",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gpt-4.1-nano-2025-04-14",
+  "name": "gpt-4.1-nano-2025-04-14",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gpt-4o",
+  "name": "gpt-4o",
+  "context": 131072,
+  "released": "2024-05-13"
+ },
+ {
+  "id": "gpt-5",
+  "name": "gpt-5",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gpt-5-2025-08-07",
+  "name": "gpt-5-2025-08-07",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gpt-5-chat-latest",
+  "name": "gpt-5-chat-latest",
+  "context": 409600,
+  "released": ""
+ },
+ {
+  "id": "gpt-5-codex",
+  "name": "gpt-5-codex",
+  "context": 409600,
+  "released": ""
+ },
+ {
+  "id": "gpt-5-mini",
+  "name": "gpt-5-mini",
+  "context": 278528,
+  "released": "2025-08-07"
+ },
+ {
+  "id": "gpt-5-mini-2025-08-07",
+  "name": "gpt-5-mini-2025-08-07",
+  "context": 0,
+  "released": "2025-08-07"
+ },
+ {
+  "id": "gpt-5-nano",
+  "name": "gpt-5-nano",
+  "context": 409600,
+  "released": "2025-08-07"
+ },
+ {
+  "id": "gpt-5-nano-2025-08-07",
+  "name": "gpt-5-nano-2025-08-07",
+  "context": 0,
+  "released": "2025-08-07"
+ },
+ {
+  "id": "gpt-5-pro",
+  "name": "gpt-5-pro",
+  "context": 0,
+  "released": "2025-10-06"
+ },
+ {
+  "id": "gpt-5.1",
+  "name": "gpt-5.1",
+  "context": 0,
+  "released": "2025-11-13"
+ },
+ {
+  "id": "gpt-5.1-2025-11-13",
+  "name": "gpt-5.1-2025-11-13",
+  "context": 0,
+  "released": "2025-11-13"
+ },
+ {
+  "id": "gpt-5.1-chat-latest",
+  "name": "gpt-5.1-chat-latest",
+  "context": 0,
+  "released": "2025-11-13"
+ },
+ {
+  "id": "gpt-5.1-codex",
+  "name": "gpt-5.1-codex",
+  "context": 409600,
+  "released": ""
+ },
+ {
+  "id": "gpt-5.1-codex-max",
+  "name": "gpt-5.1-codex-max",
+  "context": 409600,
+  "released": ""
+ },
+ {
+  "id": "gpt-5.1-codex-mini",
+  "name": "gpt-5.1-codex-mini",
+  "context": 409600,
+  "released": ""
+ },
+ {
+  "id": "gpt-5.2",
+  "name": "gpt-5.2",
+  "context": 0,
+  "released": "2025-12-11"
+ },
+ {
+  "id": "gpt-5.2-2025-12-11",
+  "name": "gpt-5.2-2025-12-11",
+  "context": 0,
+  "released": "2025-12-11"
+ },
+ {
+  "id": "gpt-5.2-chat-latest",
+  "name": "gpt-5.2-chat-latest",
+  "context": 0,
+  "released": "2025-12-11"
+ },
+ {
+  "id": "gpt-5.2-codex",
+  "name": "gpt-5.2-codex",
+  "context": 409600,
+  "released": ""
+ },
+ {
+  "id": "gpt-5.2-pro",
+  "name": "gpt-5.2-pro",
+  "context": 0,
+  "released": "2025-12-11"
+ },
+ {
+  "id": "gpt-5.2-pro-2025-12-11",
+  "name": "gpt-5.2-pro-2025-12-11",
+  "context": 0,
+  "released": "2025-12-11"
+ },
+ {
+  "id": "gpt-5.3-chat-latest",
+  "name": "gpt-5.3-chat-latest",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gpt-5.3-codex",
+  "name": "gpt-5.3-codex",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gpt-5.4",
+  "name": "gpt-5.4",
+  "context": 0,
+  "released": "2026-03-05"
+ },
+ {
+  "id": "gpt-5.4-2026-03-05",
+  "name": "gpt-5.4-2026-03-05",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "gpt-5.4-pro",
+  "name": "gpt-5.4-pro",
+  "context": 0,
+  "released": "2026-03-05"
+ },
+ {
+  "id": "gpt-5.5",
+  "name": "gpt-5.5",
+  "context": 0,
+  "released": "2026-04-23"
+ },
+ {
+  "id": "gpt-5.6-luna",
+  "name": "gpt-5.6-luna",
+  "context": 0,
+  "released": "2026-07-09"
+ },
+ {
+  "id": "gpt-5.6-sol",
+  "name": "gpt-5.6-sol",
+  "context": 0,
+  "released": "2026-07-09"
+ },
+ {
+  "id": "gpt-5.6-terra",
+  "name": "gpt-5.6-terra",
+  "context": 0,
+  "released": "2026-07-09"
+ },
+ {
+  "id": "gpt-6-astra",
+  "name": "gpt-6-astra",
+  "context": 1050000,
+  "released": "2026-09-04"
+ },
+ {
+  "id": "gpt-6-luna",
+  "name": "gpt-6-luna",
+  "context": 0,
+  "released": "2026-09-22"
+ },
+ {
+  "id": "gpt-6-sol",
+  "name": "gpt-6-sol",
+  "context": 0,
+  "released": "2026-09-22"
+ },
+ {
+  "id": "gpt-6.1-sol",
+  "name": "gpt-6.1-sol",
+  "context": 1049997,
+  "released": "2026-09-29"
+ },
+ {
+  "id": "gpt-6.2-astra",
+  "name": "gpt-6.2-astra",
+  "context": 1000000,
+  "released": "2026-11-17"
+ },
+ {
+  "id": "gpt-6.2-sol",
+  "name": "gpt-6.2-sol",
+  "context": 0,
+  "released": "2026-11-17"
+ },
+ {
+  "id": "gpt-6.3-astra",
+  "name": "gpt-6.3-astra",
+  "context": 1000000,
+  "released": "2026-12-17"
+ },
+ {
+  "id": "gpt-mock",
+  "name": "gpt-mock",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "grok-4.5",
+  "name": "grok-4.5",
+  "context": 0,
+  "released": "2026-07-08"
+ },
+ {
+  "id": "grok-4.6",
+  "name": "grok-4.6",
+  "context": 0,
+  "released": "2026-08-12"
+ },
+ {
+  "id": "kimi-k2.7-code",
+  "name": "kimi-k2.7-code",
+  "context": 0,
+  "released": "2026-06-12"
+ },
+ {
+  "id": "kimi-k3",
+  "name": "kimi-k3",
+  "context": 0,
+  "released": "2026-07-16"
+ },
+ {
+  "id": "lyrics-2.0",
+  "name": "lyrics-2.0",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "minimax-m3",
+  "name": "minimax-m3",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "mock-resp-model",
+  "name": "mock-resp-model",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "mock-tool-model",
+  "name": "mock-tool-model",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "mock-tool-model-dto",
+  "name": "mock-tool-model-dto",
+  "context": 0,
+  "released": ""
+ },
+ {
+  "id": "qwen3.7-max",
+  "name": "qwen3.7-max",
+  "context": 0,
+  "released": "2026-05-21"
+ },
+ {
+  "id": "qwen3.8-flash",
+  "name": "qwen3.8-flash",
+  "context": 0,
+  "released": "2026-08-26"
+ },
+ {
+  "id": "qwen3.8-max",
+  "name": "qwen3.8-max",
+  "context": 0,
+  "released": "2026-08-02"
+ }
+]
