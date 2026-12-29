@@ -9,7 +9,7 @@ APIQIK（公司网关）的 OpenCode / Magpie provider 插件。
 - **积分余额**：用控制台登录态读 `/api/console/wallet/balance`，以「Credits（积分）：已用 / 总量」窗口交给 magpie，由 magpie 自己显示百分比、进度条和历史曲线；access token 过期前 5 分钟自动续期（一次性 refresh token 在 magpie 的账号锁内轮换）。
 - **多个账号**：magpie 按账号分别保存登录态，可同时登录多个 APIQIK 账号。
 - **多把 Key**：卡片按钮「换一把 API Key」在本账号的 `magpie-*` Key 之间切换或新建；「在控制台管理 Key」打开控制台令牌页。也支持用「API Key」方式只添加 Key（只调用模型，不显示积分）。
-- **模型目录**：内置 chat 模型快照 `models.json` 作兜底；签入后用 Key 调网关 `/v1/models` 取实时列表，网关拒绝当前 Key 时自动换一把/新建一把再重试。
+- **模型目录**：内置模型快照 `models.json`（191 个网关模型，含 `kind`：chat / image / video / audio / embedding 等）作兜底；签入后用 Key 调网关 `/v1/models` 取实时列表，网关拒绝当前 Key 时自动换一把/新建一把再重试。媒体类模型标好输出模态（不会混进聊天列表）；思考类模型给出 `low/medium/high/xhigh/max` 五档 effort。
 - `provider id` 为 `apiqik`，与旧的「公司」自定义供应商（`test-apiqik-kratos-apiqik`）可同时存在、互不影响。
 
 ## 使用

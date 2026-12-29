@@ -1,890 +1,1347 @@
 [
- {
-  "id": "aqa",
-  "name": "aqa",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-3-5-haiku-20241022",
-  "name": "claude-3-5-haiku-20241022",
-  "context": 204800,
-  "released": "2024-10-22"
- },
- {
-  "id": "claude-3-5-sonnet-20240620",
-  "name": "claude-3-5-sonnet-20240620",
-  "context": 204800,
-  "released": "2024-06-21"
- },
- {
-  "id": "claude-3-5-sonnet-20241022",
-  "name": "claude-3-5-sonnet-20241022",
-  "context": 204800,
-  "released": "2024-10-22"
- },
- {
-  "id": "claude-3-7-sonnet-20250219",
-  "name": "claude-3-7-sonnet-20250219",
-  "context": 204800,
-  "released": "2025-02-24"
- },
- {
-  "id": "claude-fable-5",
-  "name": "claude-fable-5",
-  "context": 0,
-  "released": "2026-06-07"
- },
- {
-  "id": "claude-fable-5-1",
-  "name": "claude-fable-5-1",
-  "context": 1000000,
-  "released": "2026-09-01"
- },
- {
-  "id": "claude-fable-5-2",
-  "name": "claude-fable-5-2",
-  "context": 0,
-  "released": "2026-11-09"
- },
- {
-  "id": "claude-fable-5-thinking",
-  "name": "claude-fable-5-thinking",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-haiku-4-5",
-  "name": "claude-haiku-4-5",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-haiku-4-5-20251001",
-  "name": "claude-haiku-4-5-20251001",
-  "context": 204800,
-  "released": "2025-10-15"
- },
- {
-  "id": "claude-haiku-4-5-20251001-thinking",
-  "name": "claude-haiku-4-5-20251001-thinking",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-haiku-5-5",
-  "name": "claude-haiku-5-5",
-  "context": 1000000,
-  "released": "2026-10-07"
- },
- {
-  "id": "claude-opus-4-1-20250805",
-  "name": "claude-opus-4-1-20250805",
-  "context": 204800,
-  "released": ""
- },
- {
-  "id": "claude-opus-4-1-20250805-thinking",
-  "name": "claude-opus-4-1-20250805-thinking",
-  "context": 204800,
-  "released": ""
- },
- {
-  "id": "claude-opus-4-20250514",
-  "name": "claude-opus-4-20250514",
-  "context": 204800,
-  "released": "2025-05-22"
- },
- {
-  "id": "claude-opus-4-5",
-  "name": "claude-opus-4-5",
-  "context": 0,
-  "released": "2025-11-24"
- },
- {
-  "id": "claude-opus-4-5-20251101",
-  "name": "claude-opus-4-5-20251101",
-  "context": 204800,
-  "released": "2025-11-24"
- },
- {
-  "id": "claude-opus-4-5-20251101-thinking",
-  "name": "claude-opus-4-5-20251101-thinking",
-  "context": 204800,
-  "released": ""
- },
- {
-  "id": "claude-opus-4-6",
-  "name": "claude-opus-4-6",
-  "context": 0,
-  "released": "2026-02-04"
- },
- {
-  "id": "claude-opus-4-6-high",
-  "name": "claude-opus-4-6-high",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-opus-4-6-low",
-  "name": "claude-opus-4-6-low",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-opus-4-6-medium",
-  "name": "claude-opus-4-6-medium",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-opus-4-6-thinking",
-  "name": "claude-opus-4-6-thinking",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-opus-4-7",
-  "name": "claude-opus-4-7",
-  "context": 0,
-  "released": "2026-04-14"
- },
- {
-  "id": "claude-opus-4-7-thinking",
-  "name": "claude-opus-4-7-thinking",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-opus-4-8",
-  "name": "claude-opus-4-8",
-  "context": 0,
-  "released": "2026-05-28"
- },
- {
-  "id": "claude-opus-5",
-  "name": "claude-opus-5",
-  "context": 0,
-  "released": "2026-07-24"
- },
- {
-  "id": "claude-opus-5-5",
-  "name": "claude-opus-5-5",
-  "context": 0,
-  "released": "2026-09-22"
- },
- {
-  "id": "claude-sonnet-4",
-  "name": "claude-sonnet-4",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-sonnet-4-20250514",
-  "name": "claude-sonnet-4-20250514",
-  "context": 0,
-  "released": "2025-05-22"
- },
- {
-  "id": "claude-sonnet-4-20250514-thinking",
-  "name": "claude-sonnet-4-20250514-thinking",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-sonnet-4-5",
-  "name": "claude-sonnet-4-5",
-  "context": 0,
-  "released": "2025-09-29"
- },
- {
-  "id": "claude-sonnet-4-5-20250929",
-  "name": "claude-sonnet-4-5-20250929",
-  "context": 204800,
-  "released": "2025-09-29"
- },
- {
-  "id": "claude-sonnet-4-5-20250929-thinking",
-  "name": "claude-sonnet-4-5-20250929-thinking",
-  "context": 204800,
-  "released": ""
- },
- {
-  "id": "claude-sonnet-4-6",
-  "name": "claude-sonnet-4-6",
-  "context": 0,
-  "released": "2026-02-17"
- },
- {
-  "id": "claude-sonnet-4-6-thinking",
-  "name": "claude-sonnet-4-6-thinking",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "claude-sonnet-5",
-  "name": "claude-sonnet-5",
-  "context": 0,
-  "released": "2026-06-29"
- },
- {
-  "id": "claude-sonnet-5-5",
-  "name": "claude-sonnet-5-5",
-  "context": 0,
-  "released": "2026-09-28"
- },
- {
-  "id": "deep-research-pro-preview-12-2025",
-  "name": "deep-research-pro-preview-12-2025",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "deepseek-mock",
-  "name": "deepseek-mock",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "deepseek-v4-flash",
-  "name": "deepseek-v4-flash",
-  "context": 0,
-  "released": "2026-04-24"
- },
- {
-  "id": "deepseek-v4-pro",
-  "name": "deepseek-v4-pro",
-  "context": 0,
-  "released": "2026-04-24"
- },
- {
-  "id": "deepseek-v4-pro-0813",
-  "name": "deepseek-v4-pro-0813",
-  "context": 0,
-  "released": "2026-08-13"
- },
- {
-  "id": "deepseek-v4.1-flash",
-  "name": "deepseek-v4.1-flash",
-  "context": 0,
-  "released": "2026-09-10"
- },
- {
-  "id": "deepseek-v4.1-flash-1017",
-  "name": "deepseek-v4.1-flash-1017",
-  "context": 1000000,
-  "released": "2026-10-17"
- },
- {
-  "id": "deepseek-v4.1-flash-1214",
-  "name": "deepseek-v4.1-flash-1214",
-  "context": 1000000,
-  "released": "2026-12-14"
- },
- {
-  "id": "doubao-seed-1-6-flash-250828",
-  "name": "doubao-seed-1-6-flash-250828",
-  "context": 0,
-  "released": "2025-08-28"
- },
- {
-  "id": "doubao-seed-2-0-pro-260215",
-  "name": "doubao-seed-2-0-pro-260215",
-  "context": 0,
-  "released": "2026-02-14"
- },
- {
-  "id": "doubao-seed-2-1-pro-260628",
-  "name": "doubao-seed-2-1-pro-260628",
-  "context": 256000,
-  "released": "2026-06-23"
- },
- {
-  "id": "doubao-seed-2-1-turbo-260628",
-  "name": "doubao-seed-2-1-turbo-260628",
-  "context": 0,
-  "released": "2026-06-23"
- },
- {
-  "id": "doubao-seed-evolving",
-  "name": "doubao-seed-evolving",
-  "context": 0,
-  "released": "2026-06-23"
- },
- {
-  "id": "ernie-5.5-flash-preview",
-  "name": "ernie-5.5-flash-preview",
-  "context": 1000000,
-  "released": "2026-11-27"
- },
- {
-  "id": "ernie-light-dt-1.0",
-  "name": "ernie-light-dt-1.0",
-  "context": 1000000,
-  "released": "2026-11-27"
- },
- {
-  "id": "gemini-2.0-flash",
-  "name": "gemini-2.0-flash",
-  "context": 1048576,
-  "released": ""
- },
- {
-  "id": "gemini-2.0-flash-001",
-  "name": "gemini-2.0-flash-001",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-2.0-flash-lite",
-  "name": "gemini-2.0-flash-lite",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-2.0-flash-lite-001",
-  "name": "gemini-2.0-flash-lite-001",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-2.5-computer-use-preview-10-2025",
-  "name": "gemini-2.5-computer-use-preview-10-2025",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-2.5-flash",
-  "name": "gemini-2.5-flash",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-2.5-flash-lite",
-  "name": "gemini-2.5-flash-lite",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-2.5-flash-lite-preview-09-2025",
-  "name": "gemini-2.5-flash-lite-preview-09-2025",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-2.5-pro",
-  "name": "gemini-2.5-pro",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-3-flash-preview",
-  "name": "gemini-3-flash-preview",
-  "context": 0,
-  "released": "2025-12-17"
- },
- {
-  "id": "gemini-3-pro-preview",
-  "name": "gemini-3-pro-preview",
-  "context": 0,
-  "released": "2025-11-18"
- },
- {
-  "id": "gemini-3.1-flash-lite",
-  "name": "gemini-3.1-flash-lite",
-  "context": 0,
-  "released": "2026-05-07"
- },
- {
-  "id": "gemini-3.1-flash-lite-preview",
-  "name": "gemini-3.1-flash-lite-preview",
-  "context": 0,
-  "released": "2026-03-03"
- },
- {
-  "id": "gemini-3.1-pro-preview",
-  "name": "gemini-3.1-pro-preview",
-  "context": 0,
-  "released": "2026-02-19"
- },
- {
-  "id": "gemini-3.1-pro-preview-customtools",
-  "name": "gemini-3.1-pro-preview-customtools",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-3.5-flash",
-  "name": "gemini-3.5-flash",
-  "context": 0,
-  "released": "2026-05-19"
- },
- {
-  "id": "gemini-3.5-flash-lite",
-  "name": "gemini-3.5-flash-lite",
-  "context": 0,
-  "released": "2026-07-21"
- },
- {
-  "id": "gemini-3.6-flash",
-  "name": "gemini-3.6-flash",
-  "context": 0,
-  "released": "2026-07-21"
- },
- {
-  "id": "gemini-3.8-flash",
-  "name": "gemini-3.8-flash",
-  "context": 1000000,
-  "released": "2026-09-02"
- },
- {
-  "id": "gemini-4-argon",
-  "name": "gemini-4-argon",
-  "context": 0,
-  "released": "2026-10-13"
- },
- {
-  "id": "gemini-flash-latest",
-  "name": "gemini-flash-latest",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-flash-lite-latest",
-  "name": "gemini-flash-lite-latest",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-omni-flash-preview",
-  "name": "gemini-omni-flash-preview",
-  "context": 0,
-  "released": "2026-06-30"
- },
- {
-  "id": "gemini-pro-latest",
-  "name": "gemini-pro-latest",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-robotics-er-1.5-preview",
-  "name": "gemini-robotics-er-1.5-preview",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemini-robotics-er-1.6-preview",
-  "name": "gemini-robotics-er-1.6-preview",
-  "context": 0,
-  "released": "2026-04-14"
- },
- {
-  "id": "gemma-3-12b-it",
-  "name": "gemma-3-12b-it",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemma-3-1b-it",
-  "name": "gemma-3-1b-it",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemma-3-27b-it",
-  "name": "gemma-3-27b-it",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemma-3-4b-it",
-  "name": "gemma-3-4b-it",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemma-3n-e2b-it",
-  "name": "gemma-3n-e2b-it",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gemma-3n-e4b-it",
-  "name": "gemma-3n-e4b-it",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "glm-5",
-  "name": "glm-5",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "glm-5.1",
-  "name": "glm-5.1",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "glm-5.2",
-  "name": "glm-5.2",
-  "context": 0,
-  "released": "2026-06-16"
- },
- {
-  "id": "glm-5.3",
-  "name": "glm-5.3",
-  "context": 1000000,
-  "released": "2026-08-14"
- },
- {
-  "id": "glm-5.3-flash",
-  "name": "glm-5.3-flash",
-  "context": 1000000,
-  "released": "2026-08-26"
- },
- {
-  "id": "gpt-4.1",
-  "name": "gpt-4.1",
-  "context": 0,
-  "released": "2025-04-14"
- },
- {
-  "id": "gpt-4.1-2025-04-14",
-  "name": "gpt-4.1-2025-04-14",
-  "context": 0,
-  "released": "2025-04-14"
- },
- {
-  "id": "gpt-4.1-mini",
-  "name": "gpt-4.1-mini",
-  "context": 1048576,
-  "released": "2025-04-14"
- },
- {
-  "id": "gpt-4.1-mini-2025-04-14",
-  "name": "gpt-4.1-mini-2025-04-14",
-  "context": 1048576,
-  "released": "2025-04-14"
- },
- {
-  "id": "gpt-4.1-nano",
-  "name": "gpt-4.1-nano",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gpt-4.1-nano-2025-04-14",
-  "name": "gpt-4.1-nano-2025-04-14",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gpt-4o",
-  "name": "gpt-4o",
-  "context": 131072,
-  "released": "2024-05-13"
- },
- {
-  "id": "gpt-5",
-  "name": "gpt-5",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gpt-5-2025-08-07",
-  "name": "gpt-5-2025-08-07",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gpt-5-chat-latest",
-  "name": "gpt-5-chat-latest",
-  "context": 409600,
-  "released": ""
- },
- {
-  "id": "gpt-5-codex",
-  "name": "gpt-5-codex",
-  "context": 409600,
-  "released": ""
- },
- {
-  "id": "gpt-5-mini",
-  "name": "gpt-5-mini",
-  "context": 278528,
-  "released": "2025-08-07"
- },
- {
-  "id": "gpt-5-mini-2025-08-07",
-  "name": "gpt-5-mini-2025-08-07",
-  "context": 0,
-  "released": "2025-08-07"
- },
- {
-  "id": "gpt-5-nano",
-  "name": "gpt-5-nano",
-  "context": 409600,
-  "released": "2025-08-07"
- },
- {
-  "id": "gpt-5-nano-2025-08-07",
-  "name": "gpt-5-nano-2025-08-07",
-  "context": 0,
-  "released": "2025-08-07"
- },
- {
-  "id": "gpt-5-pro",
-  "name": "gpt-5-pro",
-  "context": 0,
-  "released": "2025-10-06"
- },
- {
-  "id": "gpt-5.1",
-  "name": "gpt-5.1",
-  "context": 0,
-  "released": "2025-11-13"
- },
- {
-  "id": "gpt-5.1-2025-11-13",
-  "name": "gpt-5.1-2025-11-13",
-  "context": 0,
-  "released": "2025-11-13"
- },
- {
-  "id": "gpt-5.1-chat-latest",
-  "name": "gpt-5.1-chat-latest",
-  "context": 0,
-  "released": "2025-11-13"
- },
- {
-  "id": "gpt-5.1-codex",
-  "name": "gpt-5.1-codex",
-  "context": 409600,
-  "released": ""
- },
- {
-  "id": "gpt-5.1-codex-max",
-  "name": "gpt-5.1-codex-max",
-  "context": 409600,
-  "released": ""
- },
- {
-  "id": "gpt-5.1-codex-mini",
-  "name": "gpt-5.1-codex-mini",
-  "context": 409600,
-  "released": ""
- },
- {
-  "id": "gpt-5.2",
-  "name": "gpt-5.2",
-  "context": 0,
-  "released": "2025-12-11"
- },
- {
-  "id": "gpt-5.2-2025-12-11",
-  "name": "gpt-5.2-2025-12-11",
-  "context": 0,
-  "released": "2025-12-11"
- },
- {
-  "id": "gpt-5.2-chat-latest",
-  "name": "gpt-5.2-chat-latest",
-  "context": 0,
-  "released": "2025-12-11"
- },
- {
-  "id": "gpt-5.2-codex",
-  "name": "gpt-5.2-codex",
-  "context": 409600,
-  "released": ""
- },
- {
-  "id": "gpt-5.2-pro",
-  "name": "gpt-5.2-pro",
-  "context": 0,
-  "released": "2025-12-11"
- },
- {
-  "id": "gpt-5.2-pro-2025-12-11",
-  "name": "gpt-5.2-pro-2025-12-11",
-  "context": 0,
-  "released": "2025-12-11"
- },
- {
-  "id": "gpt-5.3-chat-latest",
-  "name": "gpt-5.3-chat-latest",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gpt-5.3-codex",
-  "name": "gpt-5.3-codex",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gpt-5.4",
-  "name": "gpt-5.4",
-  "context": 0,
-  "released": "2026-03-05"
- },
- {
-  "id": "gpt-5.4-2026-03-05",
-  "name": "gpt-5.4-2026-03-05",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "gpt-5.4-pro",
-  "name": "gpt-5.4-pro",
-  "context": 0,
-  "released": "2026-03-05"
- },
- {
-  "id": "gpt-5.5",
-  "name": "gpt-5.5",
-  "context": 0,
-  "released": "2026-04-23"
- },
- {
-  "id": "gpt-5.6-luna",
-  "name": "gpt-5.6-luna",
-  "context": 0,
-  "released": "2026-07-09"
- },
- {
-  "id": "gpt-5.6-sol",
-  "name": "gpt-5.6-sol",
-  "context": 0,
-  "released": "2026-07-09"
- },
- {
-  "id": "gpt-5.6-terra",
-  "name": "gpt-5.6-terra",
-  "context": 0,
-  "released": "2026-07-09"
- },
- {
-  "id": "gpt-6-astra",
-  "name": "gpt-6-astra",
-  "context": 1050000,
-  "released": "2026-09-04"
- },
- {
-  "id": "gpt-6-luna",
-  "name": "gpt-6-luna",
-  "context": 0,
-  "released": "2026-09-22"
- },
- {
-  "id": "gpt-6-sol",
-  "name": "gpt-6-sol",
-  "context": 0,
-  "released": "2026-09-22"
- },
- {
-  "id": "gpt-6.1-sol",
-  "name": "gpt-6.1-sol",
-  "context": 1049997,
-  "released": "2026-09-29"
- },
- {
-  "id": "gpt-6.2-astra",
-  "name": "gpt-6.2-astra",
-  "context": 1000000,
-  "released": "2026-11-17"
- },
- {
-  "id": "gpt-6.2-sol",
-  "name": "gpt-6.2-sol",
-  "context": 0,
-  "released": "2026-11-17"
- },
- {
-  "id": "gpt-6.3-astra",
-  "name": "gpt-6.3-astra",
-  "context": 1000000,
-  "released": "2026-12-17"
- },
- {
-  "id": "gpt-mock",
-  "name": "gpt-mock",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "grok-4.5",
-  "name": "grok-4.5",
-  "context": 0,
-  "released": "2026-07-08"
- },
- {
-  "id": "grok-4.6",
-  "name": "grok-4.6",
-  "context": 0,
-  "released": "2026-08-12"
- },
- {
-  "id": "kimi-k2.7-code",
-  "name": "kimi-k2.7-code",
-  "context": 0,
-  "released": "2026-06-12"
- },
- {
-  "id": "kimi-k3",
-  "name": "kimi-k3",
-  "context": 0,
-  "released": "2026-07-16"
- },
- {
-  "id": "lyrics-2.0",
-  "name": "lyrics-2.0",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "minimax-m3",
-  "name": "minimax-m3",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "mock-resp-model",
-  "name": "mock-resp-model",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "mock-tool-model",
-  "name": "mock-tool-model",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "mock-tool-model-dto",
-  "name": "mock-tool-model-dto",
-  "context": 0,
-  "released": ""
- },
- {
-  "id": "qwen3.7-max",
-  "name": "qwen3.7-max",
-  "context": 0,
-  "released": "2026-05-21"
- },
- {
-  "id": "qwen3.8-flash",
-  "name": "qwen3.8-flash",
-  "context": 0,
-  "released": "2026-08-26"
- },
- {
-  "id": "qwen3.8-max",
-  "name": "qwen3.8-max",
-  "context": 0,
-  "released": "2026-08-02"
- }
+  {
+    "id": "gpt-image-2.6-flare",
+    "name": "gpt-image-2.6-flare",
+    "kind": "image",
+    "context": 0,
+    "released": "2026-10-28"
+  },
+  {
+    "id": "gpt-5.6-sol",
+    "name": "gpt-5.6-sol",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-07-09"
+  },
+  {
+    "id": "ernie-light-dt-1.0",
+    "name": "ernie-light-dt-1.0",
+    "kind": "chat",
+    "context": 1000000,
+    "released": "2026-11-27"
+  },
+  {
+    "id": "claude-sonnet-4-6-thinking",
+    "name": "claude-sonnet-4-6-thinking",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-opus-4-6-medium",
+    "name": "claude-opus-4-6-medium",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "ernie-5.5-flash-preview",
+    "name": "ernie-5.5-flash-preview",
+    "kind": "chat",
+    "context": 1000000,
+    "released": "2026-11-27"
+  },
+  {
+    "id": "claude-sonnet-4-5-20250929-thinking",
+    "name": "claude-sonnet-4-5-20250929-thinking",
+    "kind": "chat",
+    "context": 204800,
+    "released": ""
+  },
+  {
+    "id": "gemini-nano-banana-3",
+    "name": "gemini-nano-banana-3",
+    "kind": "image",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-6.3-astra",
+    "name": "gpt-6.3-astra",
+    "kind": "chat",
+    "context": 1000000,
+    "released": "2026-12-17"
+  },
+  {
+    "id": "claude-opus-4-1-20250805",
+    "name": "claude-opus-4-1-20250805",
+    "kind": "chat",
+    "context": 204800,
+    "released": ""
+  },
+  {
+    "id": "claude-opus-4-7-thinking",
+    "name": "claude-opus-4-7-thinking",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-realtime-1.5",
+    "name": "gpt-realtime-1.5",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-5.2-codex",
+    "name": "gpt-5.2-codex",
+    "kind": "chat",
+    "context": 409600,
+    "released": ""
+  },
+  {
+    "id": "gpt-4.1-nano",
+    "name": "gpt-4.1-nano",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "veo-3.0-generate-001",
+    "name": "veo-3.0-generate-001",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gemini-3.1-flash-image-preview",
+    "name": "gemini-3.1-flash-image-preview",
+    "kind": "image",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-fable-5-thinking",
+    "name": "claude-fable-5-thinking",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "wan2.6-i2v-flash",
+    "name": "wan2.6-i2v-flash",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-opus-4-6-high",
+    "name": "claude-opus-4-6-high",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-opus-4-1-20250805-thinking",
+    "name": "claude-opus-4-1-20250805-thinking",
+    "kind": "chat",
+    "context": 204800,
+    "released": ""
+  },
+  {
+    "id": "claude-sonnet-4-20250514-thinking",
+    "name": "claude-sonnet-4-20250514-thinking",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-image-1.5",
+    "name": "gpt-image-1.5",
+    "kind": "image",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-audio-2025-08-28",
+    "name": "gpt-audio-2025-08-28",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-audio-1.5",
+    "name": "gpt-audio-1.5",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-audio-mini-2025-10-06",
+    "name": "gpt-audio-mini-2025-10-06",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-5.4-2026-03-05",
+    "name": "gpt-5.4-2026-03-05",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-5.1-codex-mini",
+    "name": "gpt-5.1-codex-mini",
+    "kind": "chat",
+    "context": 409600,
+    "released": ""
+  },
+  {
+    "id": "gpt-5-chat-latest",
+    "name": "gpt-5-chat-latest",
+    "kind": "chat",
+    "context": 409600,
+    "released": ""
+  },
+  {
+    "id": "gpt-5-2025-08-07",
+    "name": "gpt-5-2025-08-07",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-4o-mini-audio-preview",
+    "name": "gpt-4o-mini-audio-preview",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-4.1-nano-2025-04-14",
+    "name": "gpt-4.1-nano-2025-04-14",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "chatgpt-image-latest",
+    "name": "chatgpt-image-latest",
+    "kind": "image",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-realtime-mini-2025-12-15",
+    "name": "gpt-realtime-mini-2025-12-15",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "veo-3.0-fast-generate-001",
+    "name": "veo-3.0-fast-generate-001",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-realtime-mini",
+    "name": "gpt-realtime-mini",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-realtime-mini-2025-10-06",
+    "name": "gpt-realtime-mini-2025-10-06",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-haiku-4-5",
+    "name": "claude-haiku-4-5",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "wan2.6-r2v-flash",
+    "name": "wan2.6-r2v-flash",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-opus-4-6-low",
+    "name": "claude-opus-4-6-low",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-image-1-mini",
+    "name": "gpt-image-1-mini",
+    "kind": "image",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-5.3-codex",
+    "name": "gpt-5.3-codex",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-5.1-codex",
+    "name": "gpt-5.1-codex",
+    "kind": "chat",
+    "context": 409600,
+    "released": ""
+  },
+  {
+    "id": "gpt-5",
+    "name": "gpt-5",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "dall-e-3",
+    "name": "dall-e-3",
+    "kind": "image",
+    "context": 2048,
+    "released": ""
+  },
+  {
+    "id": "gpt-realtime",
+    "name": "gpt-realtime",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "veo-3.1-generate-preview",
+    "name": "veo-3.1-generate-preview",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "veo-2.0-generate-001",
+    "name": "veo-2.0-generate-001",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-realtime-2025-08-28",
+    "name": "gpt-realtime-2025-08-28",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "sora-2-pro",
+    "name": "sora-2-pro",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "v7",
+    "name": "v7",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "deepseek-v4.1-flash-1214",
+    "name": "deepseek-v4.1-flash-1214",
+    "kind": "chat",
+    "context": 1000000,
+    "released": "2026-12-14"
+  },
+  {
+    "id": "claude-opus-4-6-thinking",
+    "name": "claude-opus-4-6-thinking",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-sonnet-4",
+    "name": "claude-sonnet-4",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-haiku-4-5-20251001-thinking",
+    "name": "claude-haiku-4-5-20251001-thinking",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-opus-4-5-20251101-thinking",
+    "name": "claude-opus-4-5-20251101-thinking",
+    "kind": "chat",
+    "context": 204800,
+    "released": ""
+  },
+  {
+    "id": "gpt-5.1-codex-max",
+    "name": "gpt-5.1-codex-max",
+    "kind": "chat",
+    "context": 409600,
+    "released": ""
+  },
+  {
+    "id": "gpt-image-1",
+    "name": "gpt-image-1",
+    "kind": "image",
+    "context": 1024,
+    "released": ""
+  },
+  {
+    "id": "gpt-audio-mini-2025-12-15",
+    "name": "gpt-audio-mini-2025-12-15",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-audio-mini",
+    "name": "gpt-audio-mini",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-audio",
+    "name": "gpt-audio",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "music-2.6",
+    "name": "music-2.6",
+    "kind": "audio",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-4o-realtime-preview",
+    "name": "gpt-4o-realtime-preview",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "dall-e-2",
+    "name": "dall-e-2",
+    "kind": "image",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "veo-3.1-fast-generate-preview",
+    "name": "veo-3.1-fast-generate-preview",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-5.3-chat-latest",
+    "name": "gpt-5.3-chat-latest",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "sora-2",
+    "name": "sora-2",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "kling-4.0",
+    "name": "kling-4.0",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-3-5-sonnet-20240620",
+    "name": "claude-3-5-sonnet-20240620",
+    "kind": "chat",
+    "context": 204800,
+    "released": "2024-06-21"
+  },
+  {
+    "id": "gpt-5-codex",
+    "name": "gpt-5-codex",
+    "kind": "chat",
+    "context": 409600,
+    "released": ""
+  },
+  {
+    "id": "kling-4.0-flash",
+    "name": "kling-4.0-flash",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-11-04"
+  },
+  {
+    "id": "veo3.1-pro",
+    "name": "veo3.1-pro",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "deepseek-v4.1-flash-1017",
+    "name": "deepseek-v4.1-flash-1017",
+    "kind": "chat",
+    "context": 1000000,
+    "released": "2026-10-17"
+  },
+  {
+    "id": "text-embedding-ada-002",
+    "name": "text-embedding-ada-002",
+    "kind": "embedding",
+    "context": 61440,
+    "released": ""
+  },
+  {
+    "id": "gpt-mock",
+    "name": "gpt-mock",
+    "kind": "embedding",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "doubao-embedding-vision-251215",
+    "name": "doubao-embedding-vision-251215",
+    "kind": "embedding",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "doubao-seedance-2-0-260128",
+    "name": "doubao-seedance-2-0-260128",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "viduq3-pro",
+    "name": "viduq3-pro",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-sonnet-4-20250514",
+    "name": "claude-sonnet-4-20250514",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-05-22"
+  },
+  {
+    "id": "doubao-seed-2-1-pro-260628",
+    "name": "doubao-seed-2-1-pro-260628",
+    "kind": "chat",
+    "context": 256000,
+    "released": "2026-06-23",
+    "output": 256000
+  },
+  {
+    "id": "doubao-seed-2-0-pro-260215",
+    "name": "doubao-seed-2-0-pro-260215",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-02-14"
+  },
+  {
+    "id": "claude-sonnet-5",
+    "name": "claude-sonnet-5",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-06-29"
+  },
+  {
+    "id": "claude-opus-4-5-20251101",
+    "name": "claude-opus-4-5-20251101",
+    "kind": "chat",
+    "context": 204800,
+    "released": "2025-11-24"
+  },
+  {
+    "id": "claude-3-5-haiku-20241022",
+    "name": "claude-3-5-haiku-20241022",
+    "kind": "chat",
+    "context": 204800,
+    "released": "2024-10-22"
+  },
+  {
+    "id": "claude-sonnet-4-5-20250929",
+    "name": "claude-sonnet-4-5-20250929",
+    "kind": "chat",
+    "context": 204800,
+    "released": "2025-09-29"
+  },
+  {
+    "id": "wan2.7-i2v",
+    "name": "wan2.7-i2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-04-03"
+  },
+  {
+    "id": "wan2.6-image",
+    "name": "wan2.6-image",
+    "kind": "image",
+    "context": 0,
+    "released": "2025-12-15"
+  },
+  {
+    "id": "claude-sonnet-4-5",
+    "name": "claude-sonnet-4-5",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-09-29"
+  },
+  {
+    "id": "gpt-5.4-pro",
+    "name": "gpt-5.4-pro",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-03-05"
+  },
+  {
+    "id": "claude-sonnet-4-6",
+    "name": "claude-sonnet-4-6",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-02-17"
+  },
+  {
+    "id": "gpt-5.5",
+    "name": "gpt-5.5",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-04-23"
+  },
+  {
+    "id": "gpt-5.2-chat-latest",
+    "name": "gpt-5.2-chat-latest",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-12-11"
+  },
+  {
+    "id": "gpt-5.2-2025-12-11",
+    "name": "gpt-5.2-2025-12-11",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-12-11"
+  },
+  {
+    "id": "gpt-5.1-chat-latest",
+    "name": "gpt-5.1-chat-latest",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-11-13"
+  },
+  {
+    "id": "gpt-5.1",
+    "name": "gpt-5.1",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-11-13"
+  },
+  {
+    "id": "gpt-4o",
+    "name": "gpt-4o",
+    "kind": "chat",
+    "context": 131072,
+    "released": "2024-05-13"
+  },
+  {
+    "id": "doubao-seed-1-6-flash-250828",
+    "name": "doubao-seed-1-6-flash-250828",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-08-28"
+  },
+  {
+    "id": "whisper-1",
+    "name": "whisper-1",
+    "kind": "transcription",
+    "context": 0,
+    "released": "2023-03-01"
+  },
+  {
+    "id": "gpt-image-2",
+    "name": "gpt-image-2",
+    "kind": "image",
+    "context": 0,
+    "released": "2026-04-21"
+  },
+  {
+    "id": "gemini-3.1-flash-image",
+    "name": "gemini-3.1-flash-image",
+    "kind": "image",
+    "context": 0,
+    "released": "2026-05-28"
+  },
+  {
+    "id": "wan2.7-image",
+    "name": "wan2.7-image",
+    "kind": "image",
+    "context": 0,
+    "released": "2026-04-01"
+  },
+  {
+    "id": "wan2.7-r2v",
+    "name": "wan2.7-r2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-04-03"
+  },
+  {
+    "id": "claude-3-7-sonnet-20250219",
+    "name": "claude-3-7-sonnet-20250219",
+    "kind": "chat",
+    "context": 204800,
+    "released": "2025-02-24"
+  },
+  {
+    "id": "kimi-k3",
+    "name": "kimi-k3",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-07-16"
+  },
+  {
+    "id": "claude-opus-4-8",
+    "name": "claude-opus-4-8",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-05-28"
+  },
+  {
+    "id": "happyhorse-1.0-i2v",
+    "name": "happyhorse-1.0-i2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-04-22"
+  },
+  {
+    "id": "wan2.7-t2v",
+    "name": "wan2.7-t2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-04-03"
+  },
+  {
+    "id": "gemini-3.1-flash-tts-preview",
+    "name": "gemini-3.1-flash-tts-preview",
+    "kind": "speech",
+    "context": 0,
+    "released": "2026-04-15"
+  },
+  {
+    "id": "doubao-seedance-2-0-fast-260128",
+    "name": "doubao-seedance-2-0-fast-260128",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "doubao-seedance-2-0-mini-260615",
+    "name": "doubao-seedance-2-0-mini-260615",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-5.6-terra",
+    "name": "gpt-5.6-terra",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-07-09"
+  },
+  {
+    "id": "gpt-5.2-pro",
+    "name": "gpt-5.2-pro",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-12-11"
+  },
+  {
+    "id": "gpt-5.2",
+    "name": "gpt-5.2",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-12-11"
+  },
+  {
+    "id": "gpt-5-mini",
+    "name": "gpt-5-mini",
+    "kind": "chat",
+    "context": 278528,
+    "released": "2025-08-07"
+  },
+  {
+    "id": "gpt-4o-mini-realtime-preview",
+    "name": "gpt-4o-mini-realtime-preview",
+    "kind": "chat",
+    "context": 0,
+    "released": "2024-12-17"
+  },
+  {
+    "id": "gpt-4o-audio-preview-2025-06-03",
+    "name": "gpt-4o-audio-preview-2025-06-03",
+    "kind": "chat",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-4o-audio-preview",
+    "name": "gpt-4o-audio-preview",
+    "kind": "chat",
+    "context": 0,
+    "released": "2024-10-01"
+  },
+  {
+    "id": "gpt-4.1-2025-04-14",
+    "name": "gpt-4.1-2025-04-14",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-04-14"
+  },
+  {
+    "id": "gpt-4.1",
+    "name": "gpt-4.1",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-04-14"
+  },
+  {
+    "id": "gemini-3-pro-image",
+    "name": "gemini-3-pro-image",
+    "kind": "image",
+    "context": 0,
+    "released": "2026-05-28"
+  },
+  {
+    "id": "claude-haiku-4-5-20251001",
+    "name": "claude-haiku-4-5-20251001",
+    "kind": "chat",
+    "context": 204800,
+    "released": "2025-10-15"
+  },
+  {
+    "id": "happyhorse-1.0-r2v",
+    "name": "happyhorse-1.0-r2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-04-26"
+  },
+  {
+    "id": "claude-3-5-sonnet-20241022",
+    "name": "claude-3-5-sonnet-20241022",
+    "kind": "chat",
+    "context": 204800,
+    "released": "2024-10-22"
+  },
+  {
+    "id": "claude-opus-5",
+    "name": "claude-opus-5",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-07-24"
+  },
+  {
+    "id": "wan2.6-t2i",
+    "name": "wan2.6-t2i",
+    "kind": "image",
+    "context": 0,
+    "released": "2025-12-15"
+  },
+  {
+    "id": "wan2.7-i2v-2026-04-25",
+    "name": "wan2.7-i2v-2026-04-25",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-04-26"
+  },
+  {
+    "id": "wan2.6-t2v",
+    "name": "wan2.6-t2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2025-12-03"
+  },
+  {
+    "id": "wan2.7-videoedit",
+    "name": "wan2.7-videoedit",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-04-03"
+  },
+  {
+    "id": "claude-opus-4-6",
+    "name": "claude-opus-4-6",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-02-04"
+  },
+  {
+    "id": "claude-opus-4-7",
+    "name": "claude-opus-4-7",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-04-14"
+  },
+  {
+    "id": "happyhorse-1.0-t2v",
+    "name": "happyhorse-1.0-t2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-04-21"
+  },
+  {
+    "id": "wan2.6-i2v",
+    "name": "wan2.6-i2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2025-12-03"
+  },
+  {
+    "id": "claude-opus-4-5",
+    "name": "claude-opus-4-5",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-11-24"
+  },
+  {
+    "id": "wan2.6-r2v",
+    "name": "wan2.6-r2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2025-12-16"
+  },
+  {
+    "id": "gpt-5-pro",
+    "name": "gpt-5-pro",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-10-06"
+  },
+  {
+    "id": "gpt-5-nano-2025-08-07",
+    "name": "gpt-5-nano-2025-08-07",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-08-07"
+  },
+  {
+    "id": "doubao-seed-2-1-turbo-260628",
+    "name": "doubao-seed-2-1-turbo-260628",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-06-23"
+  },
+  {
+    "id": "qwen3.7-max",
+    "name": "qwen3.7-max",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-05-21"
+  },
+  {
+    "id": "happyhorse-1.0-video-edit",
+    "name": "happyhorse-1.0-video-edit",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-04-26"
+  },
+  {
+    "id": "claude-opus-4-20250514",
+    "name": "claude-opus-4-20250514",
+    "kind": "chat",
+    "context": 204800,
+    "released": "2025-05-22"
+  },
+  {
+    "id": "wan2.7-t2v-2026-04-25",
+    "name": "wan2.7-t2v-2026-04-25",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-04-26"
+  },
+  {
+    "id": "happyhorse-1.1-t2v",
+    "name": "happyhorse-1.1-t2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-06-16"
+  },
+  {
+    "id": "happyhorse-1.1-r2v",
+    "name": "happyhorse-1.1-r2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-06-16"
+  },
+  {
+    "id": "happyhorse-1.1-i2v",
+    "name": "happyhorse-1.1-i2v",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-06-16"
+  },
+  {
+    "id": "wan2.7-image-pro",
+    "name": "wan2.7-image-pro",
+    "kind": "image",
+    "context": 0,
+    "released": "2026-04-01"
+  },
+  {
+    "id": "deepseek-v4-flash",
+    "name": "deepseek-v4-flash",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-04-24"
+  },
+  {
+    "id": "doubao-seedream-5-0-pro-260628",
+    "name": "doubao-seedream-5-0-pro-260628",
+    "kind": "image",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "glm-5.2",
+    "name": "glm-5.2",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-06-16"
+  },
+  {
+    "id": "gpt-5.2-pro-2025-12-11",
+    "name": "gpt-5.2-pro-2025-12-11",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-12-11"
+  },
+  {
+    "id": "gpt-5.6-luna",
+    "name": "gpt-5.6-luna",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-07-09"
+  },
+  {
+    "id": "gpt-5.4",
+    "name": "gpt-5.4",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-03-05"
+  },
+  {
+    "id": "gpt-5.1-2025-11-13",
+    "name": "gpt-5.1-2025-11-13",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-11-13"
+  },
+  {
+    "id": "gpt-5-nano",
+    "name": "gpt-5-nano",
+    "kind": "chat",
+    "context": 409600,
+    "released": "2025-08-07"
+  },
+  {
+    "id": "gpt-5-mini-2025-08-07",
+    "name": "gpt-5-mini-2025-08-07",
+    "kind": "chat",
+    "context": 0,
+    "released": "2025-08-07"
+  },
+  {
+    "id": "gpt-4o-mini-tts",
+    "name": "gpt-4o-mini-tts",
+    "kind": "speech",
+    "context": 0,
+    "released": "2025-03-20"
+  },
+  {
+    "id": "doubao-seedream-5-0-260128",
+    "name": "doubao-seedream-5-0-260128",
+    "kind": "image",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "claude-fable-5",
+    "name": "claude-fable-5",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-06-07"
+  },
+  {
+    "id": "gemini-nano-banana-2.1",
+    "name": "gemini-nano-banana-2.1",
+    "kind": "image",
+    "context": 0,
+    "released": "2026-10-06"
+  },
+  {
+    "id": "wan3.0-video",
+    "name": "wan3.0-video",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-08-06"
+  },
+  {
+    "id": "claude-fable-5-1",
+    "name": "claude-fable-5-1",
+    "kind": "chat",
+    "context": 1000000,
+    "released": "2026-09-01",
+    "output": 128000
+  },
+  {
+    "id": "qwen-image-3.0-pro",
+    "name": "qwen-image-3.0-pro",
+    "kind": "image",
+    "context": 0,
+    "released": "2026-07-20"
+  },
+  {
+    "id": "qwen-image-3.0",
+    "name": "qwen-image-3.0",
+    "kind": "image",
+    "context": 0,
+    "released": "2026-08-04"
+  },
+  {
+    "id": "gpt-6-astra",
+    "name": "gpt-6-astra",
+    "kind": "chat",
+    "context": 1050000,
+    "released": "2026-09-04",
+    "output": 128000
+  },
+  {
+    "id": "gpt-image-2.5-flare",
+    "name": "gpt-image-2.5-flare",
+    "kind": "image",
+    "context": 400000,
+    "released": "2026-09-08"
+  },
+  {
+    "id": "gpt-6-luna",
+    "name": "gpt-6-luna",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-09-22"
+  },
+  {
+    "id": "claude-opus-5-5",
+    "name": "claude-opus-5-5",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-09-22"
+  },
+  {
+    "id": "claude-sonnet-5-5",
+    "name": "claude-sonnet-5-5",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-09-28"
+  },
+  {
+    "id": "gemini-3.8-flash",
+    "name": "gemini-3.8-flash",
+    "kind": "chat",
+    "context": 1000000,
+    "released": "2026-09-02",
+    "output": 64000
+  },
+  {
+    "id": "glm-5.3",
+    "name": "glm-5.3",
+    "kind": "chat",
+    "context": 1000000,
+    "released": "2026-08-14",
+    "output": 128000
+  },
+  {
+    "id": "doubao-seedance-2-5-260628",
+    "name": "doubao-seedance-2-5-260628",
+    "kind": "video",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "text-embedding-3-large",
+    "name": "text-embedding-3-large",
+    "kind": "embedding",
+    "context": 65536,
+    "released": "2024-01-25"
+  },
+  {
+    "id": "claude-haiku-5-5",
+    "name": "claude-haiku-5-5",
+    "kind": "chat",
+    "context": 1000000,
+    "released": "2026-10-07",
+    "output": 128000
+  },
+  {
+    "id": "glm-5.3-flash",
+    "name": "glm-5.3-flash",
+    "kind": "chat",
+    "context": 1000000,
+    "released": "2026-08-26",
+    "output": 128000
+  },
+  {
+    "id": "doubao-seedream-4-0-250828",
+    "name": "doubao-seedream-4-0-250828",
+    "kind": "image",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "doubao-seedream-4-5-251128",
+    "name": "doubao-seedream-4-5-251128",
+    "kind": "image",
+    "context": 0,
+    "released": ""
+  },
+  {
+    "id": "gpt-6-sol",
+    "name": "gpt-6-sol",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-09-22"
+  },
+  {
+    "id": "text-embedding-3-small",
+    "name": "text-embedding-3-small",
+    "kind": "embedding",
+    "context": 32768,
+    "released": "2024-01-25"
+  },
+  {
+    "id": "gpt-6.1-sol",
+    "name": "gpt-6.1-sol",
+    "kind": "chat",
+    "context": 1049997,
+    "released": "2026-09-29",
+    "output": 128000
+  },
+  {
+    "id": "gpt-image-2.5-sunburst",
+    "name": "gpt-image-2.5-sunburst",
+    "kind": "image",
+    "context": 400000,
+    "released": "2026-09-08"
+  },
+  {
+    "id": "lyria-3-pro-preview",
+    "name": "lyria-3-pro-preview",
+    "kind": "audio",
+    "context": 0,
+    "released": "2026-03-25"
+  },
+  {
+    "id": "gpt-4.1-mini-2025-04-14",
+    "name": "gpt-4.1-mini-2025-04-14",
+    "kind": "chat",
+    "context": 1048576,
+    "released": "2025-04-14"
+  },
+  {
+    "id": "gpt-4.1-mini",
+    "name": "gpt-4.1-mini",
+    "kind": "chat",
+    "context": 1048576,
+    "released": "2025-04-14"
+  },
+  {
+    "id": "doubao-seed-evolving",
+    "name": "doubao-seed-evolving",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-06-23"
+  },
+  {
+    "id": "grok-imagine-video-1.5-lite",
+    "name": "grok-imagine-video-1.5-lite",
+    "kind": "video",
+    "context": 0,
+    "released": "2026-10-01"
+  },
+  {
+    "id": "doubao-seedream-5-5-261028",
+    "name": "doubao-seedream-5-5-261028",
+    "kind": "image",
+    "context": 0,
+    "released": "2026-11-09"
+  },
+  {
+    "id": "deepseek-v4.1-flash",
+    "name": "deepseek-v4.1-flash",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-09-10"
+  },
+  {
+    "id": "gpt-image-2.6-sunburst",
+    "name": "gpt-image-2.6-sunburst",
+    "kind": "image",
+    "context": 0,
+    "released": "2026-10-28"
+  },
+  {
+    "id": "qwen3.8-flash",
+    "name": "qwen3.8-flash",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-08-26"
+  },
+  {
+    "id": "qwen3.8-max",
+    "name": "qwen3.8-max",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-08-02"
+  },
+  {
+    "id": "claude-fable-5-2",
+    "name": "claude-fable-5-2",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-11-09"
+  },
+  {
+    "id": "gpt-6.2-astra",
+    "name": "gpt-6.2-astra",
+    "kind": "chat",
+    "context": 1000000,
+    "released": "2026-11-17"
+  },
+  {
+    "id": "gpt-6.2-sol",
+    "name": "gpt-6.2-sol",
+    "kind": "chat",
+    "context": 0,
+    "released": "2026-11-17"
+  }
 ]

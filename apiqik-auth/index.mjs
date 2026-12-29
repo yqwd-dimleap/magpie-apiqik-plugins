@@ -36,35 +36,62 @@ try {
 }
 
 const isThinking = (id) =>
-  /(thinking|claude-opus|claude-sonnet|claude-fable|gpt-5|gpt-6|deepseek-v4|glm-5|kimi-k3|qwen3\.8|gemini-3\.8|doubao-seed-evolving)/i.test(String(id || ""))
+  /(thinking|claude-opus|claude-sonnet|claude-haiku|claude-fable|gpt-5|gpt-6|deepseek-v4|glm-5|kimi-k3|qwen3\.8|gemini-3\.8|doubao-seed-evolving|grok-4|minimax-m3)/i.test(String(id || ""))
 
+// 实测网关接受 low/medium/high/xhigh/max 各档（claude/gpt/deepseek/glm 都通过），
+// 统一给思考类模型这套档位（Codex/Claude Code 等客户端按此显示可选 effort）
+const EFFORT_LEVELS = ["low", "medium", "high", "xhigh", "max"]
 function variantsOf(id) {
   if (!isThinking(id)) return {}
-  return { low: { reasoningEffort: "low" }, medium: { reasoningEffort: "medium" }, high: { reasoningEffort: "high" } }
+  return Object.fromEntries(EFFORT_LEVELS.map((e) => [e, { reasoningEffort: e }]))
 }
 
-const MEDIA_RE = /(image|video|audio|tts|whisper|embed|music|realtime|seedance|veo|wan\d|vidu|happyhorse|lyria|sora|dall-e|nano-banana)/i
+// 按模型 id 猜类别（兜底清单和网关新出现的模型用）
+function kindOf(id) {
+  const s = String(id || "")
+  if (/whisper|transcrib/i.test(s)) return "transcription"
+  if (/(^|-)tts(-|$)/i.test(s)) return "speech"
+  if (/embed/i.test(s)) return "embedding"
+  if (/(sora|seedance|veo|wan\d|kling|vidu|happyhorse|video|v7$|grok-imagine-video)/i.test(s)) return "video"
+  if (/(dall-e|seedream|nano-banana|gpt-image|qwen-image|image|music|audio|realtime|lyria)/i.test(s)) return "image"
+  return "chat"
+}
 
 function modelRow(id, name) {
   const rowId = String(id || "")
   const known = CATALOG.find((m) => m.id === rowId)
   const thinking = isThinking(rowId)
+  const kind = known?.kind || kindOf(rowId)
+  const chat = kind === "chat"
+  // 只有 chat 模型给对话用；媒体类（image/video/audio/embedding）按 id 或
+  // 控制台 capabilities 标注，并让 magpie 的 MakesOnly 归类而不是当聊天模型
+  const outputs =
+    kind === "image"
+      ? { text: false, image: true }
+      : kind === "video"
+        ? { text: false, video: true }
+        : kind === "audio" || kind === "speech"
+          ? { text: false, audio: true }
+          : kind === "embedding"
+            ? { text: false }
+            : { text: true }
   return {
     id: rowId,
     name: name || known?.name || rowId,
-    limit: { context: known?.context || 0, output: 0 },
-    tool_call: true,
+    limit: { context: known?.context || 0, output: known?.output || 0 },
+    tool_call: chat,
     reasoning: thinking,
-    attachment: !MEDIA_RE.test(rowId),
-    modalities: { input: ["text", "image"], output: ["text"] },
+    attachment: chat,
+    modalities: { input: chat ? ["text", "image"] : ["text"], output: chat ? ["text"] : kind === "image" ? ["image"] : ["text"] },
     capabilities: {
       reasoning: thinking,
-      attachment: true,
-      toolcall: true,
-      input: { text: true, image: true },
-      output: { text: true },
+      attachment: chat,
+      toolcall: chat,
+      input: { text: true, image: chat },
+      output: outputs,
     },
     variants: variantsOf(rowId),
+    ...(kind === "embedding" ? { serves: "embedding" } : {}),
   }
 }
 
@@ -1152,8 +1179,9 @@ if (document.readyState === "loading") document.addEventListener("DOMContentLoad
           const id = String(m?.id ?? "")
           if (!id) continue
           const builtin = BUILTIN_MODELS[id]
+          const row = builtin || modelRow(id, m.name || id)
           out[id] = {
-            ...(builtin || modelRow(id, m.name || id)),
+            ...row,
             id,
             name: builtin?.name || m.name || id,
             api: { id, url: `${gateway}/v1`, npm: NPM },

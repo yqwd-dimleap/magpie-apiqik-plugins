@@ -51,3 +51,11 @@
   `kept=1` 不触发控制台请求，只读网关里最近一次的读数，不会额外续期或消耗 refresh token。
 - 旧小服务 `~/code/apiqik-credits` 保持停用、未在已装插件列表；其状态文件 `~/.config/magpie/apiqik-credits.json` 里的 refresh 已失效（可删除）。
 - 备份：改之前 providers.json → `/tmp/providers.before-oldgateway.json`。
+
+
+## 2026-12-30：打磨（模型分类 / effort / 快照刷新）
+
+- `models.json` 用控制台 `/api/public/models` 最新目录重建（263 条目录中网关在售 191 条），每条带 `kind`（chat 118 / image 27 / video 36 / audio 7 / embedding 5），并补 `output`（maxOutputTokens）和 `released`。旧快照里 47 个已下架模型和 90 个网关新增模型（kling-4.0、gpt-image-2、veo 等）已对齐。
+- `modelRow` 按 `kind` 标 `outputs`（image/video/audio/embedding 分别给 `image/video/audio:true`、`text:false`；embedding 加 `serves:"embedding"`），非 chat 模型 `tool_call:false`、`image:false`，magpie 的 MakesOnly 会把媒体模型从聊天列表分出去（`provider show` 显示 191 exposed of 182）。
+- 思考类模型 effort 统一给 `low/medium/high/xhigh/max`（实测网关对 claude/gpt/deepseek/glm 接受 xhigh/max），`isThinking` 补上 claude-haiku、grok-4、minimax-m3。
+- 已知未做：阿里云验证码内嵌；API Key 方式无积分；model `input.image` 统一 true（chat 模型），个别纯文本模型未细分。
