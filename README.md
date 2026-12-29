@@ -20,7 +20,7 @@
 
 ### 1. 给 AI 助手的快捷指令示例
 
-> 请帮我从 `https://github.com/qingshan-dimleap-ai/magpie-apiqik-plugins` 安装 APIQIK 的 Magpie 插件（默认安装 `apiqik-auth`，如果需要给旧自定义供应商配余额再安装 `apiqik-credits`），并按仓库 README 中的 Skill 步骤完成 `magpie plugin add`、登录引导和 `magpie quota` 验证。
+> 请帮我从 `https://github.com/yqwd-dimleap/magpie-apiqik-plugins` 安装 APIQIK 的 Magpie 插件（默认安装 `apiqik-auth`，如果需要给旧自定义供应商配余额再安装 `apiqik-credits`），并按仓库 README 中的 Skill 步骤完成 `magpie plugin add`、登录引导和 `magpie quota` 验证。
 
 ### 2. 可复用的 `SKILL.md` 模板
 
@@ -38,7 +38,7 @@ description: Install, configure, and troubleshoot APIQIK plugins (apiqik-auth an
 - Verify `magpie` CLI is available (`which magpie && magpie plugin list`).
 - Clone or update the plugin repository locally:
   ```sh
-  git clone https://github.com/qingshan-dimleap-ai/magpie-apiqik-plugins.git ~/code/magpie-apiqik-plugins
+  git clone https://github.com/yqwd-dimleap/magpie-apiqik-plugins.git ~/code/magpie-apiqik-plugins
   ```
   (If already cloned, run `git -C ~/code/magpie-apiqik-plugins pull`.)
 
@@ -94,7 +94,7 @@ description: Install, configure, and troubleshoot APIQIK plugins (apiqik-auth an
 先将本仓库克隆到本地（例如 `~/code/magpie-apiqik-plugins`）：
 
 ```sh
-git clone https://github.com/qingshan-dimleap-ai/magpie-apiqik-plugins.git ~/code/magpie-apiqik-plugins
+git clone https://github.com/yqwd-dimleap/magpie-apiqik-plugins.git ~/code/magpie-apiqik-plugins
 ```
 
 ### 插件 1：`apiqik-auth`（推荐，完整 Provider 插件）
