@@ -10,8 +10,19 @@
     "id": "gpt-5.6-sol",
     "name": "gpt-5.6-sol",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-07-09"
+    "context": 1050000,
+    "released": "2026-07-09",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "ernie-light-dt-1.0",
@@ -24,57 +35,105 @@
     "id": "claude-sonnet-4-6-thinking",
     "name": "claude-sonnet-4-6-thinking",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 1000000,
+    "released": "2026-02-17",
+    "output": 128000,
+    "reasoning": true,
+    "image": true
   },
   {
     "id": "claude-opus-4-6-medium",
     "name": "claude-opus-4-6-medium",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 1000000,
+    "released": "2026-02-04",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "ernie-5.5-flash-preview",
     "name": "ernie-5.5-flash-preview",
     "kind": "chat",
     "context": 1000000,
-    "released": "2026-11-27"
+    "released": "2026-11-27",
+    "output": 1024000,
+    "reasoning": true,
+    "image": false,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "claude-sonnet-4-5-20250929-thinking",
     "name": "claude-sonnet-4-5-20250929-thinking",
     "kind": "chat",
     "context": 204800,
-    "released": ""
+    "released": "2025-09-29",
+    "output": 64000,
+    "reasoning": true,
+    "image": true
   },
   {
     "id": "gemini-nano-banana-3",
     "name": "gemini-nano-banana-3",
     "kind": "image",
-    "context": 0,
-    "released": ""
+    "context": 131072,
+    "released": "2026-12-08",
+    "output": 65536,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "minimal",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "gpt-6.3-astra",
     "name": "gpt-6.3-astra",
     "kind": "chat",
     "context": 1000000,
-    "released": "2026-12-17"
+    "released": "2026-12-17",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "claude-opus-4-1-20250805",
     "name": "claude-opus-4-1-20250805",
     "kind": "chat",
     "context": 204800,
-    "released": ""
+    "released": "2025-08-05",
+    "output": 32000,
+    "reasoning": true,
+    "image": true
   },
   {
     "id": "claude-opus-4-7-thinking",
     "name": "claude-opus-4-7-thinking",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 1000000,
+    "released": "2026-04-16",
+    "output": 128000,
+    "reasoning": true,
+    "image": true
   },
   {
     "id": "gpt-realtime-1.5",
@@ -88,14 +147,26 @@
     "name": "gpt-5.2-codex",
     "kind": "chat",
     "context": 409600,
-    "released": ""
+    "released": "2025-12-11",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
   },
   {
     "id": "gpt-4.1-nano",
     "name": "gpt-4.1-nano",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 1000000,
+    "released": "2025-04-14",
+    "output": 32768,
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "veo-3.0-generate-001",
@@ -108,15 +179,33 @@
     "id": "gemini-3.1-flash-image-preview",
     "name": "gemini-3.1-flash-image-preview",
     "kind": "image",
-    "context": 0,
-    "released": ""
+    "context": 65536,
+    "released": "2026-02-26",
+    "output": 65536,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "high"
+    ]
   },
   {
     "id": "claude-fable-5-thinking",
     "name": "claude-fable-5-thinking",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 1000000,
+    "released": "2026-06-07",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "wan2.6-i2v-flash",
@@ -129,15 +218,27 @@
     "id": "claude-opus-4-6-high",
     "name": "claude-opus-4-6-high",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 1000000,
+    "released": "2026-02-04",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "claude-opus-4-1-20250805-thinking",
     "name": "claude-opus-4-1-20250805-thinking",
     "kind": "chat",
     "context": 204800,
-    "released": ""
+    "released": "2025-08-05",
+    "output": 32000,
+    "reasoning": true,
+    "image": true
   },
   {
     "id": "claude-sonnet-4-20250514-thinking",
@@ -151,7 +252,9 @@
     "name": "gpt-image-1.5",
     "kind": "image",
     "context": 0,
-    "released": ""
+    "released": "2025-11-25",
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "gpt-audio-2025-08-28",
@@ -178,29 +281,59 @@
     "id": "gpt-5.4-2026-03-05",
     "name": "gpt-5.4-2026-03-05",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 1050000,
+    "released": "2026-03-05",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
   },
   {
     "id": "gpt-5.1-codex-mini",
     "name": "gpt-5.1-codex-mini",
     "kind": "chat",
     "context": 409600,
-    "released": ""
+    "released": "2025-11-13",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "gpt-5-chat-latest",
     "name": "gpt-5-chat-latest",
     "kind": "chat",
     "context": 409600,
-    "released": ""
+    "released": "2025-08-07",
+    "output": 16384,
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "gpt-5-2025-08-07",
     "name": "gpt-5-2025-08-07",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 400000,
+    "released": "2025-08-07",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "gpt-4o-mini-audio-preview",
@@ -213,8 +346,11 @@
     "id": "gpt-4.1-nano-2025-04-14",
     "name": "gpt-4.1-nano-2025-04-14",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 1000000,
+    "released": "2025-04-14",
+    "output": 32768,
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "chatgpt-image-latest",
@@ -255,8 +391,11 @@
     "id": "claude-haiku-4-5",
     "name": "claude-haiku-4-5",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 200000,
+    "released": "2025-10-15",
+    "output": 64000,
+    "reasoning": true,
+    "image": true
   },
   {
     "id": "wan2.6-r2v-flash",
@@ -269,36 +408,74 @@
     "id": "claude-opus-4-6-low",
     "name": "claude-opus-4-6-low",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 1000000,
+    "released": "2026-02-04",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "gpt-image-1-mini",
     "name": "gpt-image-1-mini",
     "kind": "image",
     "context": 0,
-    "released": ""
+    "released": "2025-10-06",
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "gpt-5.3-codex",
     "name": "gpt-5.3-codex",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 400000,
+    "released": "2026-02-05",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
   },
   {
     "id": "gpt-5.1-codex",
     "name": "gpt-5.1-codex",
     "kind": "chat",
     "context": 409600,
-    "released": ""
+    "released": "2025-11-13",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "gpt-5",
     "name": "gpt-5",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 400000,
+    "released": "2025-08-07",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "dall-e-3",
@@ -354,42 +531,82 @@
     "name": "deepseek-v4.1-flash-1214",
     "kind": "chat",
     "context": 1000000,
-    "released": "2026-12-14"
+    "released": "2026-12-14",
+    "output": 393216,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "claude-opus-4-6-thinking",
     "name": "claude-opus-4-6-thinking",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 1000000,
+    "released": "2026-02-04",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "claude-sonnet-4",
     "name": "claude-sonnet-4",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 1000000,
+    "released": "2025-05-22",
+    "output": 64000,
+    "reasoning": true,
+    "image": true
   },
   {
     "id": "claude-haiku-4-5-20251001-thinking",
     "name": "claude-haiku-4-5-20251001-thinking",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 200000,
+    "released": "2025-10-15",
+    "output": 64000,
+    "reasoning": true,
+    "image": true
   },
   {
     "id": "claude-opus-4-5-20251101-thinking",
     "name": "claude-opus-4-5-20251101-thinking",
     "kind": "chat",
     "context": 204800,
-    "released": ""
+    "released": "2025-11-24",
+    "output": 64000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "gpt-5.1-codex-max",
     "name": "gpt-5.1-codex-max",
     "kind": "chat",
     "context": 409600,
-    "released": ""
+    "released": "2025-11-13",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
   },
   {
     "id": "gpt-image-1",
@@ -451,8 +668,11 @@
     "id": "gpt-5.3-chat-latest",
     "name": "gpt-5.3-chat-latest",
     "kind": "chat",
-    "context": 0,
-    "released": ""
+    "context": 128000,
+    "released": "2026-03-03",
+    "output": 16384,
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "sora-2",
@@ -480,7 +700,15 @@
     "name": "gpt-5-codex",
     "kind": "chat",
     "context": 409600,
-    "released": ""
+    "released": "2025-09-15",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "kling-4.0-flash",
@@ -501,14 +729,25 @@
     "name": "deepseek-v4.1-flash-1017",
     "kind": "chat",
     "context": 1000000,
-    "released": "2026-10-17"
+    "released": "2026-10-17",
+    "output": 1050000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "text-embedding-ada-002",
     "name": "text-embedding-ada-002",
     "kind": "embedding",
     "context": 61440,
-    "released": ""
+    "released": "2022-12-15",
+    "output": 1536,
+    "reasoning": false,
+    "image": false
   },
   {
     "id": "gpt-mock",
@@ -542,8 +781,11 @@
     "id": "claude-sonnet-4-20250514",
     "name": "claude-sonnet-4-20250514",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-05-22"
+    "context": 1000000,
+    "released": "2025-05-22",
+    "output": 64000,
+    "reasoning": true,
+    "image": true
   },
   {
     "id": "doubao-seed-2-1-pro-260628",
@@ -551,42 +793,90 @@
     "kind": "chat",
     "context": 256000,
     "released": "2026-06-23",
-    "output": 256000
+    "output": 256000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "doubao-seed-2-0-pro-260215",
     "name": "doubao-seed-2-0-pro-260215",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-02-14"
+    "context": 262144,
+    "released": "2026-02-14",
+    "output": 131072,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "claude-sonnet-5",
     "name": "claude-sonnet-5",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-06-29"
+    "context": 1000000,
+    "released": "2026-06-29",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "claude-opus-4-5-20251101",
     "name": "claude-opus-4-5-20251101",
     "kind": "chat",
     "context": 204800,
-    "released": "2025-11-24"
+    "released": "2025-11-24",
+    "output": 64000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "claude-3-5-haiku-20241022",
     "name": "claude-3-5-haiku-20241022",
     "kind": "chat",
     "context": 204800,
-    "released": "2024-10-22"
+    "released": "2024-10-22",
+    "output": 8192,
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "claude-sonnet-4-5-20250929",
     "name": "claude-sonnet-4-5-20250929",
     "kind": "chat",
     "context": 204800,
-    "released": "2025-09-29"
+    "released": "2025-09-29",
+    "output": 64000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "wan2.7-i2v",
@@ -606,64 +896,135 @@
     "id": "claude-sonnet-4-5",
     "name": "claude-sonnet-4-5",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-09-29"
+    "context": 200000,
+    "released": "2025-09-29",
+    "output": 64000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "gpt-5.4-pro",
     "name": "gpt-5.4-pro",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-03-05"
+    "context": 1050000,
+    "released": "2026-03-05",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "medium",
+      "high",
+      "xhigh"
+    ]
   },
   {
     "id": "claude-sonnet-4-6",
     "name": "claude-sonnet-4-6",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-02-17"
+    "context": 1000000,
+    "released": "2026-02-17",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "gpt-5.5",
     "name": "gpt-5.5",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-04-23"
+    "context": 1050000,
+    "released": "2026-04-23",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
   },
   {
     "id": "gpt-5.2-chat-latest",
     "name": "gpt-5.2-chat-latest",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-12-11"
+    "context": 128000,
+    "released": "2025-12-11",
+    "output": 16384,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "medium"
+    ]
   },
   {
     "id": "gpt-5.2-2025-12-11",
     "name": "gpt-5.2-2025-12-11",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-12-11"
+    "context": 400000,
+    "released": "2025-12-11",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
   },
   {
     "id": "gpt-5.1-chat-latest",
     "name": "gpt-5.1-chat-latest",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-11-13"
+    "context": 128000,
+    "released": "2025-11-13",
+    "output": 16384,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "medium"
+    ]
   },
   {
     "id": "gpt-5.1",
     "name": "gpt-5.1",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-11-13"
+    "context": 400000,
+    "released": "2025-11-13",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "gpt-4o",
     "name": "gpt-4o",
     "kind": "chat",
     "context": 131072,
-    "released": "2024-05-13"
+    "released": "2024-05-13",
+    "output": 16384,
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "doubao-seed-1-6-flash-250828",
@@ -684,21 +1045,32 @@
     "name": "gpt-image-2",
     "kind": "image",
     "context": 0,
-    "released": "2026-04-21"
+    "released": "2026-04-21",
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "gemini-3.1-flash-image",
     "name": "gemini-3.1-flash-image",
     "kind": "image",
-    "context": 0,
-    "released": "2026-05-28"
+    "context": 131072,
+    "released": "2026-05-28",
+    "output": 32768,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "minimal",
+      "high"
+    ]
   },
   {
     "id": "wan2.7-image",
     "name": "wan2.7-image",
     "kind": "image",
-    "context": 0,
-    "released": "2026-04-01"
+    "context": 8192,
+    "released": "2026-04-01",
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "wan2.7-r2v",
@@ -718,15 +1090,33 @@
     "id": "kimi-k3",
     "name": "kimi-k3",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-07-16"
+    "context": 1048576,
+    "released": "2026-07-16",
+    "output": 1048576,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "claude-opus-4-8",
     "name": "claude-opus-4-8",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-05-28"
+    "context": 1000000,
+    "released": "2026-05-28",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "happyhorse-1.0-i2v",
@@ -746,8 +1136,11 @@
     "id": "gemini-3.1-flash-tts-preview",
     "name": "gemini-3.1-flash-tts-preview",
     "kind": "speech",
-    "context": 0,
-    "released": "2026-04-15"
+    "context": 8192,
+    "released": "2026-04-15",
+    "output": 16384,
+    "reasoning": false,
+    "image": false
   },
   {
     "id": "doubao-seedance-2-0-fast-260128",
@@ -767,29 +1160,67 @@
     "id": "gpt-5.6-terra",
     "name": "gpt-5.6-terra",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-07-09"
+    "context": 1050000,
+    "released": "2026-07-09",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "gpt-5.2-pro",
     "name": "gpt-5.2-pro",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-12-11"
+    "context": 400000,
+    "released": "2025-12-11",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "medium",
+      "high",
+      "xhigh"
+    ]
   },
   {
     "id": "gpt-5.2",
     "name": "gpt-5.2",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-12-11"
+    "context": 400000,
+    "released": "2025-12-11",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
   },
   {
     "id": "gpt-5-mini",
     "name": "gpt-5-mini",
     "kind": "chat",
     "context": 278528,
-    "released": "2025-08-07"
+    "released": "2025-08-07",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "gpt-4o-mini-realtime-preview",
@@ -816,29 +1247,45 @@
     "id": "gpt-4.1-2025-04-14",
     "name": "gpt-4.1-2025-04-14",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-04-14"
+    "context": 1047576,
+    "released": "2025-04-14",
+    "output": 32768,
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "gpt-4.1",
     "name": "gpt-4.1",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-04-14"
+    "context": 1047576,
+    "released": "2025-04-14",
+    "output": 32768,
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "gemini-3-pro-image",
     "name": "gemini-3-pro-image",
     "kind": "image",
-    "context": 0,
-    "released": "2026-05-28"
+    "context": 65536,
+    "released": "2026-05-28",
+    "output": 32768,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "high"
+    ]
   },
   {
     "id": "claude-haiku-4-5-20251001",
     "name": "claude-haiku-4-5-20251001",
     "kind": "chat",
     "context": 204800,
-    "released": "2025-10-15"
+    "released": "2025-10-15",
+    "output": 64000,
+    "reasoning": true,
+    "image": true
   },
   {
     "id": "happyhorse-1.0-r2v",
@@ -858,8 +1305,18 @@
     "id": "claude-opus-5",
     "name": "claude-opus-5",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-07-24"
+    "context": 1000000,
+    "released": "2026-07-24",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "wan2.6-t2i",
@@ -893,15 +1350,34 @@
     "id": "claude-opus-4-6",
     "name": "claude-opus-4-6",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-02-04"
+    "context": 1000000,
+    "released": "2026-02-04",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "claude-opus-4-7",
     "name": "claude-opus-4-7",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-04-14"
+    "context": 1000000,
+    "released": "2026-04-14",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "happyhorse-1.0-t2v",
@@ -921,8 +1397,16 @@
     "id": "claude-opus-4-5",
     "name": "claude-opus-4-5",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-11-24"
+    "context": 200000,
+    "released": "2025-11-24",
+    "output": 64000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "wan2.6-r2v",
@@ -935,29 +1419,56 @@
     "id": "gpt-5-pro",
     "name": "gpt-5-pro",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-10-06"
+    "context": 400000,
+    "released": "2025-10-06",
+    "output": 272000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "high"
+    ]
   },
   {
     "id": "gpt-5-nano-2025-08-07",
     "name": "gpt-5-nano-2025-08-07",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-08-07"
+    "context": 400000,
+    "released": "2025-08-07",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "doubao-seed-2-1-turbo-260628",
     "name": "doubao-seed-2-1-turbo-260628",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-06-23"
+    "context": 262144,
+    "released": "2026-06-23",
+    "output": 262144,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "qwen3.7-max",
     "name": "qwen3.7-max",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-05-21"
+    "context": 1000000,
+    "released": "2026-05-21",
+    "output": 131072,
+    "reasoning": true,
+    "image": false
   },
   {
     "id": "happyhorse-1.0-video-edit",
@@ -971,7 +1482,10 @@
     "name": "claude-opus-4-20250514",
     "kind": "chat",
     "context": 204800,
-    "released": "2025-05-22"
+    "released": "2025-05-22",
+    "output": 32000,
+    "reasoning": true,
+    "image": true
   },
   {
     "id": "wan2.7-t2v-2026-04-25",
@@ -985,35 +1499,51 @@
     "name": "happyhorse-1.1-t2v",
     "kind": "video",
     "context": 0,
-    "released": "2026-06-16"
+    "released": "2026-06-16",
+    "reasoning": false,
+    "image": false
   },
   {
     "id": "happyhorse-1.1-r2v",
     "name": "happyhorse-1.1-r2v",
     "kind": "video",
     "context": 0,
-    "released": "2026-06-16"
+    "released": "2026-06-16",
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "happyhorse-1.1-i2v",
     "name": "happyhorse-1.1-i2v",
     "kind": "video",
     "context": 0,
-    "released": "2026-06-16"
+    "released": "2026-06-16",
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "wan2.7-image-pro",
     "name": "wan2.7-image-pro",
     "kind": "image",
-    "context": 0,
-    "released": "2026-04-01"
+    "context": 8192,
+    "released": "2026-04-01",
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "deepseek-v4-flash",
     "name": "deepseek-v4-flash",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-04-24"
+    "context": 1048576,
+    "released": "2026-04-24",
+    "output": 393216,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "doubao-seedream-5-0-pro-260628",
@@ -1026,50 +1556,113 @@
     "id": "glm-5.2",
     "name": "glm-5.2",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-06-16"
+    "context": 1000000,
+    "released": "2026-06-16",
+    "output": 131072,
+    "reasoning": true,
+    "image": false,
+    "efforts": [
+      "high",
+      "max"
+    ]
   },
   {
     "id": "gpt-5.2-pro-2025-12-11",
     "name": "gpt-5.2-pro-2025-12-11",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-12-11"
+    "context": 400000,
+    "released": "2025-12-11",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "medium",
+      "high",
+      "xhigh"
+    ]
   },
   {
     "id": "gpt-5.6-luna",
     "name": "gpt-5.6-luna",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-07-09"
+    "context": 1050000,
+    "released": "2026-07-09",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "gpt-5.4",
     "name": "gpt-5.4",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-03-05"
+    "context": 1050000,
+    "released": "2026-03-05",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
   },
   {
     "id": "gpt-5.1-2025-11-13",
     "name": "gpt-5.1-2025-11-13",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-11-13"
+    "context": 400000,
+    "released": "2025-11-13",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "gpt-5-nano",
     "name": "gpt-5-nano",
     "kind": "chat",
     "context": 409600,
-    "released": "2025-08-07"
+    "released": "2025-08-07",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "gpt-5-mini-2025-08-07",
     "name": "gpt-5-mini-2025-08-07",
     "kind": "chat",
-    "context": 0,
-    "released": "2025-08-07"
+    "context": 400000,
+    "released": "2025-08-07",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "gpt-4o-mini-tts",
@@ -1089,15 +1682,33 @@
     "id": "claude-fable-5",
     "name": "claude-fable-5",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-06-07"
+    "context": 1000000,
+    "released": "2026-06-07",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "gemini-nano-banana-2.1",
     "name": "gemini-nano-banana-2.1",
     "kind": "image",
-    "context": 0,
-    "released": "2026-10-06"
+    "context": 65536,
+    "released": "2026-10-06",
+    "output": 32768,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "minimal",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "wan3.0-video",
@@ -1112,7 +1723,16 @@
     "kind": "chat",
     "context": 1000000,
     "released": "2026-09-01",
-    "output": 128000
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "qwen-image-3.0-pro",
@@ -1134,35 +1754,77 @@
     "kind": "chat",
     "context": 1050000,
     "released": "2026-09-04",
-    "output": 128000
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "gpt-image-2.5-flare",
     "name": "gpt-image-2.5-flare",
     "kind": "image",
     "context": 400000,
-    "released": "2026-09-08"
+    "released": "2026-09-08",
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "gpt-6-luna",
     "name": "gpt-6-luna",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-09-22"
+    "context": 1050000,
+    "released": "2026-09-22",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "claude-opus-5-5",
     "name": "claude-opus-5-5",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-09-22"
+    "context": 1000000,
+    "released": "2026-09-22",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "claude-sonnet-5-5",
     "name": "claude-sonnet-5-5",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-09-28"
+    "context": 1000000,
+    "released": "2026-09-28",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "gemini-3.8-flash",
@@ -1170,7 +1832,14 @@
     "kind": "chat",
     "context": 1000000,
     "released": "2026-09-02",
-    "output": 64000
+    "output": 64000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
   },
   {
     "id": "glm-5.3",
@@ -1178,7 +1847,14 @@
     "kind": "chat",
     "context": 1000000,
     "released": "2026-08-14",
-    "output": 128000
+    "output": 128000,
+    "reasoning": true,
+    "image": false,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "doubao-seedance-2-5-260628",
@@ -1192,7 +1868,10 @@
     "name": "text-embedding-3-large",
     "kind": "embedding",
     "context": 65536,
-    "released": "2024-01-25"
+    "released": "2024-01-25",
+    "output": 3072,
+    "reasoning": false,
+    "image": false
   },
   {
     "id": "claude-haiku-5-5",
@@ -1200,7 +1879,16 @@
     "kind": "chat",
     "context": 1000000,
     "released": "2026-10-07",
-    "output": 128000
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "glm-5.3-flash",
@@ -1208,7 +1896,14 @@
     "kind": "chat",
     "context": 1000000,
     "released": "2026-08-26",
-    "output": 128000
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "doubao-seedream-4-0-250828",
@@ -1228,15 +1923,29 @@
     "id": "gpt-6-sol",
     "name": "gpt-6-sol",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-09-22"
+    "context": 1050000,
+    "released": "2026-09-22",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "text-embedding-3-small",
     "name": "text-embedding-3-small",
     "kind": "embedding",
     "context": 32768,
-    "released": "2024-01-25"
+    "released": "2024-01-25",
+    "output": 1536,
+    "reasoning": false,
+    "image": false
   },
   {
     "id": "gpt-6.1-sol",
@@ -1244,49 +1953,80 @@
     "kind": "chat",
     "context": 1049997,
     "released": "2026-09-29",
-    "output": 128000
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "gpt-image-2.5-sunburst",
     "name": "gpt-image-2.5-sunburst",
     "kind": "image",
     "context": 400000,
-    "released": "2026-09-08"
+    "released": "2026-09-08",
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "lyria-3-pro-preview",
     "name": "lyria-3-pro-preview",
     "kind": "audio",
-    "context": 0,
-    "released": "2026-03-25"
+    "context": 131072,
+    "released": "2026-03-25",
+    "output": 65536,
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "gpt-4.1-mini-2025-04-14",
     "name": "gpt-4.1-mini-2025-04-14",
     "kind": "chat",
     "context": 1048576,
-    "released": "2025-04-14"
+    "released": "2025-04-14",
+    "output": 32768,
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "gpt-4.1-mini",
     "name": "gpt-4.1-mini",
     "kind": "chat",
     "context": 1048576,
-    "released": "2025-04-14"
+    "released": "2025-04-14",
+    "output": 32768,
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "doubao-seed-evolving",
     "name": "doubao-seed-evolving",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-06-23"
+    "context": 1048576,
+    "released": "2026-06-23",
+    "output": 262144,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "none",
+      "low",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "grok-imagine-video-1.5-lite",
     "name": "grok-imagine-video-1.5-lite",
     "kind": "video",
-    "context": 0,
-    "released": "2026-10-01"
+    "context": 1024,
+    "released": "2026-10-01",
+    "reasoning": false,
+    "image": true
   },
   {
     "id": "doubao-seedream-5-5-261028",
@@ -1299,8 +2039,16 @@
     "id": "deepseek-v4.1-flash",
     "name": "deepseek-v4.1-flash",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-09-10"
+    "context": 1048576,
+    "released": "2026-09-10",
+    "output": 384000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "gpt-image-2.6-sunburst",
@@ -1313,35 +2061,81 @@
     "id": "qwen3.8-flash",
     "name": "qwen3.8-flash",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-08-26"
+    "context": 1000000,
+    "released": "2026-08-26",
+    "output": 131072,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "xhigh"
+    ]
   },
   {
     "id": "qwen3.8-max",
     "name": "qwen3.8-max",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-08-02"
+    "context": 1000000,
+    "released": "2026-08-02",
+    "output": 131072,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "xhigh"
+    ]
   },
   {
     "id": "claude-fable-5-2",
     "name": "claude-fable-5-2",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-11-09"
+    "context": 1000000,
+    "released": "2026-11-09",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "gpt-6.2-astra",
     "name": "gpt-6.2-astra",
     "kind": "chat",
     "context": 1000000,
-    "released": "2026-11-17"
+    "released": "2026-11-17",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   {
     "id": "gpt-6.2-sol",
     "name": "gpt-6.2-sol",
     "kind": "chat",
-    "context": 0,
-    "released": "2026-11-17"
+    "context": 1050000,
+    "released": "2026-11-17",
+    "output": 128000,
+    "reasoning": true,
+    "image": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   }
 ]

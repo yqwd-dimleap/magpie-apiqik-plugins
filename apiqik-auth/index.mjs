@@ -41,9 +41,18 @@ const isThinking = (id) =>
 // 实测网关接受 low/medium/high/xhigh/max 各档（claude/gpt/deepseek/glm 都通过），
 // 统一给思考类模型这套档位（Codex/Claude Code 等客户端按此显示可选 effort）
 const EFFORT_LEVELS = ["low", "medium", "high", "xhigh", "max"]
-function variantsOf(id) {
-  if (!isThinking(id)) return {}
-  return Object.fromEntries(EFFORT_LEVELS.map((e) => [e, { reasoningEffort: e }]))
+const KNOWN_EFFORTS = new Set(["none", "minimal", "low", "medium", "high", "xhigh", "max"])
+function variantsOf(id, efforts) {
+  // models.dev 给的档位优先（过滤掉不认识的词）
+  const list = Array.isArray(efforts) && efforts.length ? efforts.filter((e) => KNOWN_EFFORTS.has(e)) : []
+  if (!list.length && !isThinking(id)) return {}
+  const levels = list.length ? list : EFFORT_LEVELS
+  const out = {}
+  for (const e of levels) {
+    if (e === "none" || e === "minimal") out[e] = { reasoningEffort: e === "none" ? "none" : "minimal" }
+    else out[e] = { reasoningEffort: e }
+  }
+  return out
 }
 
 // 按模型 id 猜类别（兜底清单和网关新出现的模型用）
@@ -60,9 +69,10 @@ function kindOf(id) {
 function modelRow(id, name) {
   const rowId = String(id || "")
   const known = CATALOG.find((m) => m.id === rowId)
-  const thinking = isThinking(rowId)
+  const thinking = typeof known?.reasoning === "boolean" ? known.reasoning : isThinking(rowId)
   const kind = known?.kind || kindOf(rowId)
   const chat = kind === "chat"
+  const imageIn = typeof known?.image === "boolean" ? known.image && chat : chat
   // 只有 chat 模型给对话用；媒体类（image/video/audio/embedding）按 id 或
   // 控制台 capabilities 标注，并让 magpie 的 MakesOnly 归类而不是当聊天模型
   const outputs =
@@ -81,16 +91,16 @@ function modelRow(id, name) {
     limit: { context: known?.context || 0, output: known?.output || 0 },
     tool_call: chat,
     reasoning: thinking,
-    attachment: chat,
-    modalities: { input: chat ? ["text", "image"] : ["text"], output: chat ? ["text"] : kind === "image" ? ["image"] : ["text"] },
+    attachment: imageIn,
+    modalities: { input: imageIn ? ["text", "image"] : ["text"], output: chat ? ["text"] : kind === "image" ? ["image"] : ["text"] },
     capabilities: {
       reasoning: thinking,
-      attachment: chat,
+      attachment: imageIn,
       toolcall: chat,
-      input: { text: true, image: chat },
+      input: { text: true, image: imageIn },
       output: outputs,
     },
-    variants: variantsOf(rowId),
+    variants: variantsOf(rowId, known?.efforts),
     ...(kind === "embedding" ? { serves: "embedding" } : {}),
   }
 }
