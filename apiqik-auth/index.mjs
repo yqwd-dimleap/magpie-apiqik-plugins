@@ -107,6 +107,124 @@ function modelRow(id, name) {
 
 const BUILTIN_MODELS = Object.fromEntries(CATALOG.map((m) => [m.id, modelRow(m.id, m.name)]))
 
+// ---- 按价目表算积分（credits） -------------------------------------------------
+//
+// 价目表来自控制台 /api/public/models 的 pricing：token 模式是每 1M token 的价，
+// tiered_expr 模式按条件（输入长度 p / len，或时段 timeSchedules）选档。
+// 实测 gateway 返回的 usage 里的 credits = 控制台 /api/console/usage/logs 的
+// billedMicros/1e6，公式就是下面这个算法（prompt 已含 cached）。
+
+const PRICING_REFRESH_MS = 15 * 60 * 1000
+let PRICING = new Map() // id -> compact pricing
+function loadPricing() {
+  for (const m of CATALOG) if (m.pricing) PRICING.set(m.id, m.pricing)
+}
+loadPricing()
+
+function minutesOfDayIn(tz, at = new Date()) {
+  try {
+    const parts = new Intl.DateTimeFormat("en-US", { timeZone: tz, weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(at)
+    const get = (t) => parts.find((p) => p.type === t)?.value || ""
+    const wdMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }
+    const wd = wdMap[get("weekday")] ?? 0
+    let hh = Number(get("hour")); if (hh === 24) hh = 0
+    return { wd, minutes: hh * 60 + Number(get("minute") || 0) }
+  } catch {
+    const d = at
+    return { wd: d.getDay(), minutes: d.getHours() * 60 + d.getMinutes() }
+  }
+}
+function inWindow({ wd, minutes }, w) {
+  if (Array.isArray(w.wd) && w.wd.length && !w.wd.includes(wd)) return false
+  const start = Number(w.s ?? 0), end = Number(w.e ?? 1440)
+  return minutes >= start && minutes < end
+}
+function pickTier(pricing, input, at) {
+  const tiers = pricing.tiers || []
+  if (pricing.sched && pricing.sched.length) {
+    const t = minutesOfDayIn(pricing.sched[0].tz || "Asia/Shanghai", at)
+    for (const s of pricing.sched) {
+      if ((s.w || []).some((w) => inWindow(t, w))) {
+        const tier = tiers.find((x) => x.n === s.tier)
+        if (tier) return tier
+      }
+    }
+  }
+  for (const tier of tiers) {
+    const conds = tier.cond || []
+    if (conds.every((c) => {
+      const v = c.v === "len" || c.v === "p" ? input : input
+      if (c.op === "<=") return v <= c.th
+      if (c.op === "<") return v < c.th
+      if (c.op === ">=") return v >= c.th
+      if (c.op === ">") return v > c.th
+      if (c.op === "==") return v === c.th
+      return false
+    })) return tier
+  }
+  return tiers.length ? tiers[tiers.length - 1] : null
+}
+
+// 按控制台公式算一次调用的积分（1 积分 = 1 CRD；价格单位是每 1M token）
+function creditsOf(modelId, usage, at = new Date()) {
+  const pricing = PRICING.get(String(modelId || ""))
+  if (!pricing || !usage) return undefined
+  const prompt = Number(usage.prompt_tokens ?? usage.promptTokens ?? 0) || 0
+  const comp = Number(usage.completion_tokens ?? usage.completionTokens ?? 0) || 0
+  if (!prompt && !comp) return undefined
+  const cached = Number(usage.prompt_tokens_details?.cached_tokens ?? usage.promptTokensDetails?.cached_tokens ?? usage.cached_tokens ?? 0) || 0
+  const cacheWrite = Number(usage.prompt_tokens_details?.cache_write_tokens ?? usage.cache_write_tokens ?? usage.cache_creation_input_tokens ?? 0) || 0
+  let r
+  if (pricing.m === "token") {
+    r = { p: pricing.p, c: pricing.c, cr: pricing.cr || 0, cc: pricing.cc || 0, cc1h: pricing.cc1h }
+  } else {
+    const tier = pickTier(pricing, prompt, at)
+    if (!tier) return undefined
+    r = tier.r || {}
+  }
+  const nonCached = Math.max(0, prompt - cached - cacheWrite)
+  const cc = cacheWrite > 0 ? (r.cc || r.cc30m || r.cc12h || 0) : 0
+  const total = (nonCached * (r.p || 0) + cached * (r.cr || 0) + cacheWrite * cc + comp * (r.c || 0)) / 1e6
+  if (!Number.isFinite(total) || total < 0) return undefined
+  return Math.round(total * 1e9) / 1e9
+}
+
+// 刷新价目表：登录后调用，15 分钟内不重复
+let pricingAt = 0
+async function refreshPricing(consoleUrl) {
+  if (Date.now() - pricingAt < PRICING_REFRESH_MS) return
+  pricingAt = Date.now()
+  try {
+    const out = []
+    for (let page = 1; page <= 6; page++) {
+      const r = await httpJson(`${consoleUrl}/api/public/models?page=${page}&pageSize=100`, { headers: { accept: "application/json" } }, 20000)
+      const list = r.body?.data?.models
+      if (!Array.isArray(list) || !list.length) break
+      out.push(...list)
+      if (out.length >= (r.body?.data?.total ?? 0)) break
+    }
+    if (out.length) {
+      const next = new Map()
+      for (const m of out) {
+        const p = m?.pricing
+        if (!p) continue
+        if (p.mode === "token" && p.token) {
+          next.set(String(m.name), { m: "token", p: Number(p.token.inputPrice) || 0, c: Number(p.token.outputPrice) || 0, cr: Number(p.token.cachedInputPrice) || 0, cc: Number(p.token.cacheCreationPrice) || 0, cc1h: Number(p.token.cacheCreation1hPrice) || 0 })
+        } else if (p.mode === "tiered_expr" && p.tieredExpr?.tiers) {
+          next.set(String(m.name), {
+            m: "tiered_expr",
+            tiers: p.tieredExpr.tiers.map((t) => ({ n: t.name || "", cond: (t.conditions || []).map((c) => ({ v: c.variable, op: c.operator, th: Number(c.threshold) })), r: Object.fromEntries((t.rates || []).map((x) => [x.dimension, Number(x.price) || 0])) })),
+            ...(Array.isArray(p.tieredExpr.timeSchedules) ? { sched: p.tieredExpr.timeSchedules.map((sc) => ({ tier: sc.tierName || "", tz: sc.timezone || "", w: (sc.windows || []).map((w) => ({ wd: w.weekdays, s: w.startMinute, e: w.endMinute })) })) } : {}),
+          })
+        }
+      }
+      if (next.size) PRICING = next
+    }
+  } catch {}
+}
+
+
+
 // 内置快照不是账号自己的实时列表：标记为 fallback，magpie 不会把兜底列表
 // 当成账号的真实模型清单（与 raccoon 等社区插件一致）
 function fellBack(models) {
@@ -937,28 +1055,115 @@ if (document.readyState === "loading") document.addEventListener("DOMContentLoad
         const key = apiKeyOf(auth)
         if (!key) return {}
         const gateway = gatewayUrlOf(options, auth)
+        // 登录态可用时顺便刷新价目表（15 分钟一次，失败保持旧表）
+        if (auth.type === "oauth") refreshPricing(consoleUrlOf(options, auth))
+        // 记录/改写响应的 usage.credit（按控制台账单价目算每次调用的积分消耗）
+        const modelOfBody = (body) => {
+          if (typeof body !== "string" || !body) return ""
+          try { return String(JSON.parse(body)?.model || "") } catch { return "" }
+        }
+        const patchJson = (jsonText, model) => {
+          try {
+            const j = JSON.parse(jsonText)
+            const u = j?.usage
+            if (u && model) {
+              const credit = creditsOf(model, u)
+              if (credit !== undefined) {
+                u.credit = credit
+                return JSON.stringify(j)
+              }
+            }
+          } catch {}
+          return jsonText
+        }
+        const patchSseLine = (line, model) => {
+          if (!line.startsWith("data:")) return line
+          const payload = line.slice(5).trim()
+          if (!payload || payload === "[DONE]") return line
+          try {
+            const j = JSON.parse(payload)
+            const u = j?.usage
+            if (u && model) {
+              const credit = creditsOf(model, u)
+              if (credit !== undefined) {
+                u.credit = credit
+                return "data: " + JSON.stringify(j)
+              }
+            }
+          } catch {}
+          return line
+        }
+        const wrapResponse = async (res, model) => {
+          if (!res.ok || !model) return res
+          const ct = (res.headers.get("content-type") || "").toLowerCase()
+          if (ct.includes("text/event-stream")) {
+            if (!res.body) return res
+            const decoder = new TextDecoder()
+            const encoder = new TextEncoder()
+            let buf = ""
+            const transform = new TransformStream({
+              transform(chunk, controller) {
+                buf += decoder.decode(chunk, { stream: true })
+                let idx
+                while ((idx = buf.indexOf("\n")) >= 0) {
+                  const line = buf.slice(0, idx)
+                  buf = buf.slice(idx + 1)
+                  controller.enqueue(encoder.encode(patchSseLine(line, model) + "\n"))
+                }
+              },
+              flush(controller) {
+                buf += decoder.decode()
+                if (buf) controller.enqueue(encoder.encode(patchSseLine(buf, model)))
+              },
+            })
+            const headers = new Headers(res.headers)
+            headers.delete("content-length")
+            return new Response(res.body.pipeThrough(transform), { status: res.status, statusText: res.statusText, headers })
+          }
+          if (ct.includes("application/json")) {
+            const text = await res.text()
+            const patched = patchJson(text, model)
+            const headers = new Headers(res.headers)
+            headers.set("content-length", String(new TextEncoder().encode(patched).length))
+            return new Response(patched, { status: res.status, statusText: res.statusText, headers })
+          }
+          return res
+        }
+        const doFetch = async (input, init) => {
+          const res = await fetch(input, init)
+          if (res.status !== 401 || auth.type !== "oauth") return res
+          try {
+            const body = init.body
+            const rewindable = body == null || typeof body === "string" || body instanceof ArrayBuffer || ArrayBuffer.isView(body)
+            if (!rewindable) return res
+            const latest = (await readStoredAuth(auth)) || auth
+            const fresh = await freshAuth(latest)
+            const next = await rotateKey(fresh)
+            if (!next?.apiKey || next.apiKey === key) return res
+            await saveAuth(next)
+            const h = new Headers(init.headers || {})
+            h.set("Authorization", `Bearer ${next.apiKey}`)
+            return await fetch(input, { ...init, headers: h })
+          } catch {
+            return res
+          }
+        }
         return {
           baseURL: `${gateway}/v1`,
           apiKey: key,
           async fetch(input, init = {}) {
-            const res = await fetch(input, init)
-            if (res.status !== 401 || auth.type !== "oauth") return res
-            // 当前 API Key 被拒，但控制台登录态仍可用：切到另一把/新建一把后重试一次
-            try {
-              const body = init.body
-              const rewindable = body == null || typeof body === "string" || body instanceof ArrayBuffer || ArrayBuffer.isView(body)
-              if (!rewindable) return res
-              const latest = (await readStoredAuth(auth)) || auth
-              const fresh = await freshAuth(latest)
-              const next = await rotateKey(fresh)
-              if (!next?.apiKey || next.apiKey === key) return res
-              await saveAuth(next)
-              const h = new Headers(init.headers || {})
-              h.set("Authorization", `Bearer ${next.apiKey}`)
-              return await fetch(input, { ...init, headers: h })
-            } catch {
-              return res
+            const model = modelOfBody(init.body)
+            // 请求里带模型名（用于补 usage.credit）；若 input 是 Request 对象则也尝试读取
+            let extraModel = model
+            if (!extraModel && typeof input !== "string" && input?.clone) {
+              try {
+                const clone = input.clone()
+                const txt = await clone.text()
+                extraModel = modelOfBody(txt)
+              } catch {}
             }
+            const res = await doFetch(input, init)
+            return await wrapResponse(res, extraModel)
           },
         }
       },

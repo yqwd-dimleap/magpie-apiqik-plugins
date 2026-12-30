@@ -18,9 +18,18 @@ const apiKey = arg("--api-key") || process.env.APIQIK_API_KEY || (() => {
 const modelsDevPath = arg("--models-dev") || process.env.MAGPIE_MODELS_DEV || join(homedir(), ".cache/magpie/models.json")
 
 async function json(url, init) {
-  const r = await fetch(url, { ...init, signal: AbortSignal.timeout(30000) })
-  if (!r.ok) throw new Error(`${url} HTTP ${r.status}`)
-  return r.json()
+  let last
+  for (let i = 0; i < 3; i++) {
+    try {
+      const r = await fetch(url, { ...init, signal: AbortSignal.timeout(30000) })
+      if (!r.ok) throw new Error(`${url} HTTP ${r.status}`)
+      return await r.json()
+    } catch (e) {
+      last = e
+      await new Promise((r) => setTimeout(r, 500 * (i + 1)))
+    }
+  }
+  throw last
 }
 
 const gw = []
@@ -63,6 +72,45 @@ const candidates = (id) => {
   return out
 }
 
+// 把控制台定价压成运行时算积分用的紧凑表（每 1M token 价，单位为积分/CRD）
+const rateNum = (v) => {
+  const n = Number(v)
+  return Number.isFinite(n) ? n : 0
+}
+function compactPricing(p) {
+  if (!p || typeof p !== "object") return undefined
+  if (p.mode === "token" && p.token) {
+    const t = p.token
+    return {
+      m: "token",
+      p: rateNum(t.inputPrice),
+      c: rateNum(t.outputPrice),
+      cr: rateNum(t.cachedInputPrice),
+      cc: rateNum(t.cacheCreationPrice),
+      cc1h: rateNum(t.cacheCreation1hPrice),
+    }
+  }
+  if (p.mode === "tiered_expr" && p.tieredExpr) {
+    const te = p.tieredExpr
+    const tiers = (te.tiers || []).map((t) => ({
+      n: t.name || "",
+      cond: (t.conditions || []).map((c) => ({ v: c.variable, op: c.operator, th: Number(c.threshold) })),
+      r: Object.fromEntries((t.rates || []).map((r) => [r.dimension, rateNum(r.price)])),
+    }))
+    const sched = (te.timeSchedules || []).map((s) => ({
+      tier: s.tierName || "",
+      tz: s.timezone || "",
+      w: (s.windows || []).map((w) => ({
+        wd: w.weekdays,
+        s: w.startMinute,
+        e: w.endMinute,
+      })),
+    }))
+    return { m: "tiered_expr", tiers, ...(sched.length ? { sched } : {}) }
+  }
+  return undefined
+}
+
 const out = []
 for (const id of gw) {
   const m = byName.get(id)
@@ -88,6 +136,10 @@ for (const id of gw) {
     ? mm.reasoning_options.flatMap((o) => (Array.isArray(o?.values) ? o.values : []))
     : []
   if (efforts.length) row.efforts = [...new Set(efforts)]
+  if (kind === "chat") {
+    const pr = compactPricing(m.pricing)
+    if (pr) row.pricing = pr
+  }
   out.push(row)
 }
 const counts = {}

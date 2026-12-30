@@ -1,6 +1,6 @@
 {
   "name": "@local/opencode-apiqik-auth",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "APIQIK（公司网关）账号登录：控制台账号密码登录、自动签发并管理 API Key、积分余额与模型目录，可登录多个账号与多个 Key。",
   "type": "module",
   "main": "./opencode.mjs",
