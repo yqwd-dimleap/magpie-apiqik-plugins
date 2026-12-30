@@ -65,3 +65,10 @@
 - `refreshSession`：只有 400/401/403（`invalid refresh token` 等明确拒绝）才抛 `signIn:"expired"` 标账号失效；
 - 5xx / 429 / 网络错误 → 抛 `transient`，不标失效，usage 返回 `signIn:"kept"`，等下次续期重试。
 - 测试：mock 502 → kept、401 → expired、正常 → renewed。
+
+## 2026-12-30 08:40：维护版本号
+
+- `apiqik-auth/package.json`：`0.1.0` → `0.2.0`，新增 `CHANGELOG.md`（汇总 0.1.0→0.2.0 的所有功能/修复），打 tag `v0.2.0`。
+- `apiqik-credits/package.json`：`0.1.0` → `0.1.1`。
+- 已提交并推送到组织仓库（commit `7b55e05`，tag `v0.2.0`）；`apiqik-credits` 也建了本地 git 仓库。
+- 以后每次改功能：改 `package.json` 版本号 + `CHANGELOG.md` 一条 + tag，再 push。
