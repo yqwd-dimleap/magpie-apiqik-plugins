@@ -277,6 +277,9 @@ export async function ApiqikAuthPlugin(input = {}, options = {}) {
     }
   }
 
+  // 只有控制台明确拒绝（400/401/403，如 invalid refresh token）才算登录失效；
+  // 5xx / 429 / 网络抖动等可恢复错误不把账号标成失效，留给下次续期重试
+  const REFUSED = new Set([400, 401, 403])
   async function refreshSession(consoleUrl, refreshToken) {
     const r = await httpJson(`${consoleUrl}/api/account/token/refresh`, {
       method: "POST",
@@ -285,8 +288,13 @@ export async function ApiqikAuthPlugin(input = {}, options = {}) {
     })
     const a = r.body?.data?.auth
     if (r.status !== 200 || !r.body?.success || !a?.accessToken || !a?.refreshToken) {
-      const err = new Error(r.body?.message || `登录已失效（HTTP ${r.status}），请重新登录`)
-      err.signIn = "expired"
+      if (REFUSED.has(r.status)) {
+        const err = new Error(r.body?.message || `登录已失效（HTTP ${r.status}），请重新登录`)
+        err.signIn = "expired"
+        throw err
+      }
+      const err = new Error(r.body?.message || `续期暂时失败（HTTP ${r.status}），稍后重试`)
+      err.transient = true
       throw err
     }
     return {

@@ -59,3 +59,9 @@
 - `modelRow` 按 `kind` 标 `outputs`（image/video/audio/embedding 分别给 `image/video/audio:true`、`text:false`；embedding 加 `serves:"embedding"`），非 chat 模型 `tool_call:false`、`image:false`，magpie 的 MakesOnly 会把媒体模型从聊天列表分出去（`provider show` 显示 191 exposed of 182）。
 - 思考类模型 effort 统一给 `low/medium/high/xhigh/max`（实测网关对 claude/gpt/deepseek/glm 接受 xhigh/max），`isThinking` 补上 claude-haiku、grok-4、minimax-m3。
 - 已知未做：阿里云验证码内嵌；API Key 方式无积分；model `input.image` 统一 true（chat 模型），个别纯文本模型未细分。
+
+## 2026-12-30 08:20：续期失败按状态码区分
+
+- `refreshSession`：只有 400/401/403（`invalid refresh token` 等明确拒绝）才抛 `signIn:"expired"` 标账号失效；
+- 5xx / 429 / 网络错误 → 抛 `transient`，不标失效，usage 返回 `signIn:"kept"`，等下次续期重试。
+- 测试：mock 502 → kept、401 → expired、正常 → renewed。
